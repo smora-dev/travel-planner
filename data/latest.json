@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T21:47+00:00",
+ "updated_at": "2026-12-17T18:06+00:00",
  "demo": false,
  "currency": "USD",
  "nights": 7,
@@ -201,77 +201,82 @@
       "return": "2027-02-09",
       "price": 397,
       "sources": {
-       "fli": 397
+       "trvl": 397
       },
       "check": false,
       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-02-02%20through%202027-02-09",
-      "seen": "2026-12-16T03:43+00:00"
+      "seen": "2026-12-17T15:03+00:00"
      },
      "days": {
+      "2027-02-01": 403,
       "2027-02-02": 397,
       "2027-02-03": 397,
       "2027-02-04": 397,
       "2027-02-05": 397,
+      "2027-02-06": 397,
+      "2027-02-07": 399,
       "2027-02-08": 397,
       "2027-02-09": 397,
       "2027-02-10": 397,
       "2027-02-11": 397,
       "2027-02-12": 397,
-      "2027-02-13": 397,
+      "2027-02-13": 403,
+      "2027-02-14": 397,
       "2027-02-15": 397,
       "2027-02-16": 397,
+      "2027-02-17": 397,
+      "2027-02-18": 397,
       "2027-02-19": 399,
       "2027-02-20": 397,
+      "2027-02-21": 397,
       "2027-02-22": 397,
       "2027-02-23": 397,
-      "2027-02-24": 397
+      "2027-02-24": 397,
+      "2027-02-25": 397,
+      "2027-02-26": 397,
+      "2027-02-27": 397,
+      "2027-02-28": 397
      },
      "alt": {
-      "4": {
-       "date": "2027-02-03",
-       "return": "2027-02-07",
-       "price": 397,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-02-03%20through%202027-02-07"
-      },
       "10": {
-       "date": "2027-02-01",
-       "return": "2027-02-11",
+       "date": "2027-02-07",
+       "return": "2027-02-17",
        "price": 397,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-02-01%20through%202027-02-11"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-02-07%20through%202027-02-17"
       }
      },
      "hotels": [
       {
-       "name": "Rosen Inn International Near The Parks",
-       "total": 458,
-       "rating": 4.0,
-       "reviews": 8770,
-       "url": "https://www.booking.com/hotel/us/quality-inn-international.html?checkin=2027-02-02&checkout=2027-02-09&group_adults=4",
-       "src": "trvl"
-      },
-      {
        "name": "Rosen Inn at Pointe Orlando",
-       "total": 474,
-       "rating": 4.3,
-       "reviews": 2919,
+       "total": 437,
+       "rating": 4.1,
+       "reviews": 31942,
        "url": "https://www.agoda.com/rosen-inn-at-pointe-orlando/hotel/orlando-fl-us.html",
        "src": "trvl"
       },
       {
-       "name": "Rosen Inn Closest to Universal",
-       "total": 508,
+       "name": "Rosen Inn International",
+       "total": 499,
        "rating": 4.2,
-       "reviews": 1453,
-       "url": "https://www.agoda.com/rosen-inn-closest-to-universal_2/hotel/orlando-fl-us.html",
+       "reviews": 2297,
+       "url": "https://www.agoda.com/rosen-inn-international/hotel/orlando-fl-us.html",
+       "src": "trvl"
+      },
+      {
+       "name": "Rosen Inn Lake Buena Vista Orlando",
+       "total": 533,
+       "rating": 4.2,
+       "reviews": 1995,
+       "url": "https://www.agoda.com/clarion-inn-lake-buena-vista-a-rosen-hotel_8/hotel/orlando-fl-us.html",
        "src": "trvl"
       }
      ],
      "car": {
       "small": {
-       "price": 106,
+       "price": 105,
        "name": "Toyota Corolla (Intermediate)",
        "provider": "CAPITAL",
-       "url": "https://mcp.octotrip.app/rental-cars/r/3d8fda28-bca1-4816-bc1f-dee03c95ffac-J74Z?c=31103&p=2204&d=2204&pt=2027-02-02T12%3A00%3A00&dt=2027-02-09T12%3A00%3A00&r=EN&a=30&h=c88e9b53a474c214bd3b2a8abf404273&l=en&t=MCO",
+       "url": "https://mcp.octotrip.app/rental-cars/r/7f8969d6-b65a-450f-8a27-0507fe71e302-6P7J?c=31103&p=2204&d=2204&pt=2027-02-02T12%3A00%3A00&dt=2027-02-09T12%3A00%3A00&r=EN&a=30&h=c88e9b53a474c214bd3b2a8abf404273&l=en&t=MCO",
        "seats": 5,
        "free_cancel": true
       },
@@ -279,7 +284,7 @@
        "price": 435,
        "name": "Nissan Pathfinder (Premium)",
        "provider": "Surprice",
-       "url": "https://mcp.octotrip.app/rental-cars/r/3d8fda28-bca1-4816-bc1f-dee03c95ffac-FBX2?c=87835&p=2204&d=2204&pt=2027-02-02T12%3A00%3A00&dt=2027-02-09T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MCO",
+       "url": "https://mcp.octotrip.app/rental-cars/r/7f8969d6-b65a-450f-8a27-0507fe71e302-A4PB?c=87835&p=2204&d=2204&pt=2027-02-02T12%3A00%3A00&dt=2027-02-09T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MCO",
        "seats": 7,
        "free_cancel": true
       }
@@ -467,21 +472,21 @@
     {
      "month": "2027-05",
      "flight": {
-      "date": "2027-05-11",
-      "return": "2027-05-18",
+      "date": "2027-05-04",
+      "return": "2027-05-11",
       "price": 397,
       "sources": {
-       "fli": 397
+       "trvl": 397
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-05-11%20through%202027-05-18",
-      "seen": "2026-12-16T03:43+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-05-04%20through%202027-05-11",
+      "seen": "2026-12-17T15:03+00:00"
      },
      "days": {
       "2027-05-01": 403,
-      "2027-05-02": 399,
-      "2027-05-03": 400,
-      "2027-05-04": 409,
+      "2027-05-02": 400,
+      "2027-05-03": 399,
+      "2027-05-04": 397,
       "2027-05-05": 399,
       "2027-05-06": 403,
       "2027-05-07": 399,
@@ -492,41 +497,29 @@
       "2027-05-12": 397,
       "2027-05-13": 397,
       "2027-05-14": 400,
-      "2027-05-15": 420,
-      "2027-05-16": 399,
+      "2027-05-15": 471,
+      "2027-05-16": 397,
       "2027-05-17": 397,
       "2027-05-18": 403,
       "2027-05-19": 397,
       "2027-05-20": 403,
       "2027-05-21": 399,
-      "2027-05-22": 481,
+      "2027-05-22": 480,
       "2027-05-23": 399,
       "2027-05-24": 399,
-      "2027-05-25": 403,
+      "2027-05-25": 431,
+      "2027-05-26": 397,
       "2027-05-27": 397,
-      "2027-05-28": 434,
-      "2027-05-29": 401,
-      "2027-05-30": 413,
+      "2027-05-28": 450,
+      "2027-05-29": 450,
+      "2027-05-30": 430,
       "2027-05-31": 403
      },
-     "alt": {
-      "4": {
-       "date": "2027-05-08",
-       "return": "2027-05-12",
-       "price": 397,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-05-08%20through%202027-05-12"
-      },
-      "10": {
-       "date": "2027-05-08",
-       "return": "2027-05-18",
-       "price": 397,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-05-08%20through%202027-05-18"
-      }
-     },
+     "alt": {},
      "hotels": [
       {
        "name": "Rosen Inn Closest to Universal",
-       "total": 498,
+       "total": 513,
        "rating": 4.2,
        "reviews": 1453,
        "url": "https://www.agoda.com/rosen-inn-closest-to-universal_2/hotel/orlando-fl-us.html",
@@ -536,16 +529,16 @@
        "name": "Rosen Inn International",
        "total": 547,
        "rating": 4.2,
-       "reviews": 2296,
+       "reviews": 2297,
        "url": "https://www.agoda.com/rosen-inn-international/hotel/orlando-fl-us.html",
        "src": "trvl"
       },
       {
-       "name": "Hotel Monreale Inn & Studios I-Drive Icon Park Orlando",
-       "total": 645,
-       "rating": 4.1,
-       "reviews": 4449,
-       "url": "https://www.booking.com/hotel/us/quality-inn-international-drive-orlando.html?checkin=2027-05-11&checkout=2027-05-18&group_adults=4",
+       "name": "Rosen Inn Lake Buena Vista Orlando",
+       "total": 640,
+       "rating": 4.2,
+       "reviews": 1995,
+       "url": "https://www.agoda.com/clarion-inn-lake-buena-vista-a-rosen-hotel_8/hotel/orlando-fl-us.html",
        "src": "trvl"
       }
      ],
@@ -554,15 +547,15 @@
        "price": 237,
        "name": "Toyota Yaris (Economy)",
        "provider": "Surprice",
-       "url": "https://mcp.octotrip.app/rental-cars/r/4738a74f-71df-4c03-91ca-d7c0726843da-2YHU?c=87835&p=2204&d=2204&pt=2027-05-11T12%3A00%3A00&dt=2027-05-18T12%3A00%3A00&r=EN&a=30&h=94a9ebfd065e51fe7b714928e2f15855&l=en&t=MCO",
+       "url": "https://mcp.octotrip.app/rental-cars/r/969775f5-45f5-47a1-8f74-bde75559072f-ALZ9?c=87835&p=2204&d=2204&pt=2027-05-04T12%3A00%3A00&dt=2027-05-11T12%3A00%3A00&r=EN&a=30&h=94a9ebfd065e51fe7b714928e2f15855&l=en&t=MCO",
        "seats": 4,
        "free_cancel": true
       },
       "van": {
-       "price": 498,
+       "price": 497,
        "name": "Nissan Pathfinder (Premium)",
        "provider": "Surprice",
-       "url": "https://mcp.octotrip.app/rental-cars/r/4738a74f-71df-4c03-91ca-d7c0726843da-JHWN?c=87835&p=2204&d=2204&pt=2027-05-11T12%3A00%3A00&dt=2027-05-18T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MCO",
+       "url": "https://mcp.octotrip.app/rental-cars/r/969775f5-45f5-47a1-8f74-bde75559072f-33LT?c=87835&p=2204&d=2204&pt=2027-05-04T12%3A00%3A00&dt=2027-05-11T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MCO",
        "seats": 7,
        "free_cancel": true
       }
@@ -668,41 +661,26 @@
     {
      "month": "2027-07",
      "flight": {
-      "date": "2027-07-13",
-      "return": "2027-07-20",
-      "price": 403,
+      "date": "2027-07-14",
+      "return": "2027-07-21",
+      "price": 397,
       "sources": {
-       "fli": 403,
-       "viajante": 450
+       "fli": 397
       },
-      "check": true,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-07-13%20through%202027-07-20",
-      "seen": "2026-12-16T03:43+00:00"
+      "check": false,
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-07-14%20through%202027-07-21",
+      "seen": "2026-12-17T15:03+00:00"
      },
      "days": {
-      "2027-07-02": 491,
-      "2027-07-03": 526,
-      "2027-07-04": 543,
-      "2027-07-06": 463,
-      "2027-07-07": 463,
-      "2027-07-10": 481,
-      "2027-07-11": 491,
-      "2027-07-12": 450,
+      "2027-07-01": 450,
+      "2027-07-05": 479,
+      "2027-07-07": 414,
+      "2027-07-09": 491,
+      "2027-07-11": 445,
       "2027-07-13": 403,
-      "2027-07-14": 450,
-      "2027-07-15": 451,
-      "2027-07-17": 471,
-      "2027-07-18": 471,
-      "2027-07-19": 403,
-      "2027-07-20": 403,
+      "2027-07-14": 397,
       "2027-07-22": 403,
-      "2027-07-23": 403,
-      "2027-07-26": 403,
-      "2027-07-27": 403,
-      "2027-07-28": 403,
-      "2027-07-29": 403,
-      "2027-07-30": 476,
-      "2027-07-31": 455
+      "2027-07-30": 476
      },
      "alt": {
       "4": {
@@ -712,10 +690,10 @@
        "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-07-20%20through%202027-07-24"
       },
       "10": {
-       "date": "2027-07-16",
-       "return": "2027-07-26",
-       "price": 403,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-07-16%20through%202027-07-26"
+       "date": "2027-07-14",
+       "return": "2027-07-24",
+       "price": 397,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-07-14%20through%202027-07-24"
       }
      },
      "hotels": [
@@ -736,70 +714,8 @@
        "src": "trvl"
       },
       {
-       "name": "Clarion Inn & Suites Across From Universal Orlando Resort",
-       "total": 586,
-       "rating": 4.0,
-       "reviews": 3312,
-       "url": "https://www.booking.com/hotel/us/5827-caravan-court.html?checkin=2027-07-13&checkout=2027-07-20&group_adults=4",
-       "src": "trvl"
-      }
-     ],
-     "car": {
-      "small": {
-       "price": 150,
-       "name": "Ford Fiesta (Economy)",
-       "provider": "Autounion",
-       "url": "https://mcp.octotrip.app/rental-cars/r/c92c3a1d-d528-4acb-ac91-ce63d0d75087-M7LM?c=32090&p=2204&d=2204&pt=2027-07-13T12%3A00%3A00&dt=2027-07-20T12%3A00%3A00&r=EN&a=30&h=ccd87acc8a2b9535c2cb042c1f122c2c&l=en&t=MCO",
-       "seats": 5,
-       "free_cancel": true
-      },
-      "van": {
-       "price": 534,
-       "name": "Nissan Pathfinder (Premium)",
-       "provider": "Surprice",
-       "url": "https://mcp.octotrip.app/rental-cars/r/c92c3a1d-d528-4acb-ac91-ce63d0d75087-VT48?c=87835&p=2204&d=2204&pt=2027-07-13T12%3A00%3A00&dt=2027-07-20T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MCO",
-       "seats": 7,
-       "free_cancel": true
-      }
-     }
-    },
-    {
-     "month": "2027-08",
-     "flight": {
-      "date": "2027-08-23",
-      "return": "2027-08-30",
-      "price": 397,
-      "sources": {
-       "fli": 397
-      },
-      "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-08-23%20through%202027-08-30",
-      "seen": "2026-12-16T18:55+00:00"
-     },
-     "days": {
-      "2027-08-23": 397
-     },
-     "alt": {},
-     "hotels": [
-      {
-       "name": "Rosen Inn Closest to Universal",
-       "total": 477,
-       "rating": 4.2,
-       "reviews": 1453,
-       "url": "https://www.agoda.com/rosen-inn-closest-to-universal_2/hotel/orlando-fl-us.html",
-       "src": "trvl"
-      },
-      {
-       "name": "Clarion Inn & Suites Across From Universal Orlando Resort",
-       "total": 529,
-       "rating": 4.0,
-       "reviews": 3311,
-       "url": "https://www.booking.com/hotel/us/5827-caravan-court.html?checkin=2027-08-23&checkout=2027-08-30&group_adults=4",
-       "src": "trvl"
-      },
-      {
        "name": "Days Inn by Wyndham Orlando Conv. Center/International Dr",
-       "total": 542,
+       "total": 616,
        "rating": 4.2,
        "reviews": 430,
        "url": "https://www.agoda.com/days-inn-by-wyndham-orlando-conv-center-international-dr/hotel/orlando-fl-us.html",
@@ -808,18 +724,102 @@
      ],
      "car": {
       "small": {
-       "price": 170,
+       "price": 149,
        "name": "Ford Fiesta (Economy)",
        "provider": "Autounion",
-       "url": "https://mcp.octotrip.app/rental-cars/r/d1f97810-ad8c-43aa-bb51-39961503e277-JVRU?c=32090&p=2204&d=2204&pt=2027-08-23T12%3A00%3A00&dt=2027-08-30T12%3A00%3A00&r=EN&a=30&h=ccd87acc8a2b9535c2cb042c1f122c2c&l=en&t=MCO",
+       "url": "https://mcp.octotrip.app/rental-cars/r/fe6aba03-7f23-4285-91f2-a8780b096853-83W9?c=32090&p=2204&d=2204&pt=2027-07-14T12%3A00%3A00&dt=2027-07-21T12%3A00%3A00&r=EN&a=30&h=ccd87acc8a2b9535c2cb042c1f122c2c&l=en&t=MCO",
        "seats": 5,
        "free_cancel": true
       },
       "van": {
-       "price": 554,
+       "price": 534,
        "name": "Nissan Pathfinder (Premium)",
        "provider": "Surprice",
-       "url": "https://mcp.octotrip.app/rental-cars/r/d1f97810-ad8c-43aa-bb51-39961503e277-LVAM?c=87835&p=2204&d=2204&pt=2027-08-23T12%3A00%3A00&dt=2027-08-30T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MCO",
+       "url": "https://mcp.octotrip.app/rental-cars/r/fe6aba03-7f23-4285-91f2-a8780b096853-PWUB?c=87835&p=2204&d=2204&pt=2027-07-14T12%3A00%3A00&dt=2027-07-21T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MCO",
+       "seats": 7,
+       "free_cancel": true
+      }
+     }
+    },
+    {
+     "month": "2027-08",
+     "flight": {
+      "date": "2027-08-10",
+      "return": "2027-08-17",
+      "price": 397,
+      "sources": {
+       "fli": 397
+      },
+      "check": false,
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-08-10%20through%202027-08-17",
+      "seen": "2026-12-17T15:03+00:00"
+     },
+     "days": {
+      "2027-08-07": 413,
+      "2027-08-10": 397,
+      "2027-08-13": 397,
+      "2027-08-14": 397,
+      "2027-08-17": 397,
+      "2027-08-18": 397,
+      "2027-08-22": 397,
+      "2027-08-23": 397,
+      "2027-08-25": 397,
+      "2027-08-31": 397
+     },
+     "alt": {
+      "4": {
+       "date": "2027-08-09",
+       "return": "2027-08-13",
+       "price": 397,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-08-09%20through%202027-08-13"
+      },
+      "10": {
+       "date": "2027-08-09",
+       "return": "2027-08-19",
+       "price": 397,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-08-09%20through%202027-08-19"
+      }
+     },
+     "hotels": [
+      {
+       "name": "Rosen Inn Closest to Universal",
+       "total": 513,
+       "rating": 4.2,
+       "reviews": 1453,
+       "url": "https://www.agoda.com/rosen-inn-closest-to-universal_2/hotel/orlando-fl-us.html",
+       "src": "trvl"
+      },
+      {
+       "name": "Clarion Inn & Suites Across From Universal Orlando Resort",
+       "total": 526,
+       "rating": 4.0,
+       "reviews": 3311,
+       "url": "https://www.booking.com/hotel/us/5827-caravan-court.html?checkin=2027-08-10&checkout=2027-08-17&group_adults=4",
+       "src": "trvl"
+      },
+      {
+       "name": "Days Inn by Wyndham Orlando Conv. Center/International Dr",
+       "total": 539,
+       "rating": 4.2,
+       "reviews": 430,
+       "url": "https://www.agoda.com/days-inn-by-wyndham-orlando-conv-center-international-dr/hotel/orlando-fl-us.html",
+       "src": "trvl"
+      }
+     ],
+     "car": {
+      "small": {
+       "price": 168,
+       "name": "Ford Fiesta (Economy)",
+       "provider": "Autounion",
+       "url": "https://mcp.octotrip.app/rental-cars/r/e97625aa-f394-4cb2-9fc1-07c1a347ef9f-CAL6?c=32090&p=2204&d=2204&pt=2027-08-10T12%3A00%3A00&dt=2027-08-17T12%3A00%3A00&r=EN&a=30&h=ccd87acc8a2b9535c2cb042c1f122c2c&l=en&t=MCO",
+       "seats": 5,
+       "free_cancel": true
+      },
+      "van": {
+       "price": 553,
+       "name": "Nissan Pathfinder (Premium)",
+       "provider": "Surprice",
+       "url": "https://mcp.octotrip.app/rental-cars/r/e97625aa-f394-4cb2-9fc1-07c1a347ef9f-45LZ?c=87835&p=2204&d=2204&pt=2027-08-10T12%3A00%3A00&dt=2027-08-17T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MCO",
        "seats": 7,
        "free_cancel": true
       }
@@ -828,69 +828,42 @@
     {
      "month": "2027-09",
      "flight": {
-      "date": "2027-09-01",
-      "return": "2027-09-08",
+      "date": "2027-09-03",
+      "return": "2027-09-10",
       "price": 397,
       "sources": {
        "fli": 397
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-09-01%20through%202027-09-08",
-      "seen": "2026-12-16T03:43+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-09-03%20through%202027-09-10",
+      "seen": "2026-12-17T15:03+00:00"
      },
      "days": {
-      "2027-09-01": 397,
-      "2027-09-02": 397,
       "2027-09-03": 397,
-      "2027-09-04": 397,
-      "2027-09-05": 397,
-      "2027-09-07": 397,
-      "2027-09-08": 397,
-      "2027-09-10": 397,
-      "2027-09-12": 409,
-      "2027-09-13": 397,
-      "2027-09-14": 401,
       "2027-09-15": 397,
-      "2027-09-16": 397,
-      "2027-09-19": 397,
-      "2027-09-20": 399,
-      "2027-09-22": 397,
-      "2027-09-24": 397,
-      "2027-09-25": 397,
-      "2027-09-26": 397,
-      "2027-09-27": 397,
-      "2027-09-28": 397,
-      "2027-09-29": 397
+      "2027-09-24": 397
      },
      "alt": {
       "4": {
-       "date": "2027-09-03",
-       "return": "2027-09-07",
+       "date": "2027-09-11",
+       "return": "2027-09-15",
        "price": 397,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-09-03%20through%202027-09-07"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-09-11%20through%202027-09-15"
       },
       "10": {
-       "date": "2027-09-01",
-       "return": "2027-09-11",
-       "price": 397,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-09-01%20through%202027-09-11"
+       "date": "2027-09-14",
+       "return": "2027-09-24",
+       "price": 409,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-09-14%20through%202027-09-24"
       }
      },
      "hotels": [
       {
        "name": "Rosen Inn Closest to Universal",
-       "total": 506,
+       "total": 513,
        "rating": 4.2,
        "reviews": 1453,
        "url": "https://www.agoda.com/rosen-inn-closest-to-universal_2/hotel/orlando-fl-us.html",
-       "src": "trvl"
-      },
-      {
-       "name": "Hotel Monreale Express International Drive Orlando",
-       "total": 529,
-       "rating": 4.0,
-       "reviews": 5184,
-       "url": "https://www.booking.com/hotel/us/orlando-continental-plaza.html?checkin=2027-09-01&checkout=2027-09-08&group_adults=4",
        "src": "trvl"
       },
       {
@@ -900,14 +873,22 @@
        "reviews": 2297,
        "url": "https://www.agoda.com/rosen-inn-international/hotel/orlando-fl-us.html",
        "src": "trvl"
+      },
+      {
+       "name": "Rosen Inn Lake Buena Vista Orlando",
+       "total": 640,
+       "rating": 4.2,
+       "reviews": 1995,
+       "url": "https://www.agoda.com/clarion-inn-lake-buena-vista-a-rosen-hotel_8/hotel/orlando-fl-us.html",
+       "src": "trvl"
       }
      ],
      "car": {
       "small": {
-       "price": 170,
+       "price": 168,
        "name": "Ford Fiesta (Economy)",
        "provider": "Autounion",
-       "url": "https://mcp.octotrip.app/rental-cars/r/3ad7dcca-dde5-45b4-ab23-1ea2f3bf5661-BMQ2?c=32090&p=2204&d=2204&pt=2027-09-01T12%3A00%3A00&dt=2027-09-08T12%3A00%3A00&r=EN&a=30&h=ccd87acc8a2b9535c2cb042c1f122c2c&l=en&t=MCO",
+       "url": "https://mcp.octotrip.app/rental-cars/r/6ea69517-b6f4-4229-8851-22222c75120e-A3K9?c=32090&p=2204&d=2204&pt=2027-09-03T12%3A00%3A00&dt=2027-09-10T12%3A00%3A00&r=EN&a=30&h=ccd87acc8a2b9535c2cb042c1f122c2c&l=en&t=MCO",
        "seats": 5,
        "free_cancel": true
       },
@@ -915,7 +896,7 @@
        "price": 604,
        "name": "Nissan Pathfinder (Premium)",
        "provider": "Surprice",
-       "url": "https://mcp.octotrip.app/rental-cars/r/3ad7dcca-dde5-45b4-ab23-1ea2f3bf5661-SC8X?c=87835&p=2204&d=2204&pt=2027-09-01T12%3A00%3A00&dt=2027-09-08T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MCO",
+       "url": "https://mcp.octotrip.app/rental-cars/r/6ea69517-b6f4-4229-8851-22222c75120e-US4L?c=87835&p=2204&d=2204&pt=2027-09-03T12%3A00%3A00&dt=2027-09-10T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MCO",
        "seats": 7,
        "free_cancel": true
       }
@@ -924,89 +905,63 @@
     {
      "month": "2027-10",
      "flight": {
-      "date": "2027-10-03",
-      "return": "2027-10-10",
+      "date": "2027-10-21",
+      "return": "2027-10-28",
       "price": 397,
       "sources": {
        "fli": 397
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-10-03%20through%202027-10-10",
-      "seen": "2026-12-16T03:43+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-10-21%20through%202027-10-28",
+      "seen": "2026-12-17T15:03+00:00"
      },
      "days": {
-      "2027-10-03": 397,
-      "2027-10-04": 397,
-      "2027-10-05": 397,
-      "2027-10-06": 400,
-      "2027-10-07": 401,
-      "2027-10-08": 434,
-      "2027-10-10": 410,
-      "2027-10-11": 400,
-      "2027-10-13": 397,
-      "2027-10-14": 397,
-      "2027-10-15": 397,
-      "2027-10-16": 397,
-      "2027-10-17": 397,
-      "2027-10-18": 397,
-      "2027-10-19": 397,
-      "2027-10-20": 397,
+      "2027-10-21": 397,
       "2027-10-22": 397,
-      "2027-10-23": 397,
       "2027-10-25": 397,
       "2027-10-26": 397,
-      "2027-10-27": 397,
-      "2027-10-28": 397,
-      "2027-10-29": 397,
-      "2027-10-30": 397,
-      "2027-10-31": 397
+      "2027-10-27": 397
      },
      "alt": {
       "4": {
-       "date": "2027-10-01",
-       "return": "2027-10-05",
+       "date": "2027-10-17",
+       "return": "2027-10-21",
        "price": 397,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-10-01%20through%202027-10-05"
-      },
-      "10": {
-       "date": "2027-10-01",
-       "return": "2027-10-11",
-       "price": 397,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-10-01%20through%202027-10-11"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MCO%20on%202027-10-17%20through%202027-10-21"
       }
      },
      "hotels": [
       {
        "name": "Rosen Inn Closest to Universal",
-       "total": 506,
+       "total": 513,
        "rating": 4.2,
        "reviews": 1453,
        "url": "https://www.agoda.com/rosen-inn-closest-to-universal_2/hotel/orlando-fl-us.html",
        "src": "trvl"
       },
       {
-       "name": "Hotel Monreale Express International Drive Orlando",
-       "total": 529,
-       "rating": 4.0,
-       "reviews": 5184,
-       "url": "https://www.booking.com/hotel/us/orlando-continental-plaza.html?checkin=2027-10-03&checkout=2027-10-10&group_adults=4",
-       "src": "trvl"
-      },
-      {
        "name": "Rosen Inn International",
        "total": 547,
        "rating": 4.2,
-       "reviews": 2296,
+       "reviews": 2297,
        "url": "https://www.agoda.com/rosen-inn-international/hotel/orlando-fl-us.html",
+       "src": "trvl"
+      },
+      {
+       "name": "Hotel Monreale Inn & Studios I-Drive Icon Park Orlando",
+       "total": 620,
+       "rating": 4.1,
+       "reviews": 4449,
+       "url": "https://www.booking.com/hotel/us/quality-inn-international-drive-orlando.html?checkin=2027-10-21&checkout=2027-10-28&group_adults=4",
        "src": "trvl"
       }
      ],
      "car": {
       "small": {
-       "price": 162,
+       "price": 161,
        "name": "Ford Fiesta (Economy)",
        "provider": "Autounion",
-       "url": "https://mcp.octotrip.app/rental-cars/r/972bfbbf-b2db-496f-b8e1-965c1eaf30ad-7W92?c=32090&p=2204&d=2204&pt=2027-10-03T12%3A00%3A00&dt=2027-10-10T12%3A00%3A00&r=EN&a=30&h=ccd87acc8a2b9535c2cb042c1f122c2c&l=en&t=MCO",
+       "url": "https://mcp.octotrip.app/rental-cars/r/82fa8201-7e31-439f-9d91-8547a6fdd718-S6BR?c=32090&p=2204&d=2204&pt=2027-10-21T12%3A00%3A00&dt=2027-10-28T12%3A00%3A00&r=EN&a=30&h=ccd87acc8a2b9535c2cb042c1f122c2c&l=en&t=MCO",
        "seats": 5,
        "free_cancel": true
       },
@@ -1014,7 +969,7 @@
        "price": 604,
        "name": "Nissan Pathfinder (Premium)",
        "provider": "Surprice",
-       "url": "https://mcp.octotrip.app/rental-cars/r/972bfbbf-b2db-496f-b8e1-965c1eaf30ad-KS62?c=87835&p=2204&d=2204&pt=2027-10-03T12%3A00%3A00&dt=2027-10-10T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MCO",
+       "url": "https://mcp.octotrip.app/rental-cars/r/82fa8201-7e31-439f-9d91-8547a6fdd718-N62B?c=87835&p=2204&d=2204&pt=2027-10-21T12%3A00%3A00&dt=2027-10-28T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MCO",
        "seats": 7,
        "free_cancel": true
       }
@@ -1096,7 +1051,7 @@
    "activities": [
     {
      "name": "Tour de una hora en hidrodeslizador cerca de Orlando",
-     "price": 59,
+     "price": 60,
      "orig": "55 EUR",
      "rating": 4.9,
      "reviews": 2802,
@@ -1105,7 +1060,7 @@
     },
     {
      "name": "Rock Springs 2: tour ecológico en kayak guiado por el fondo del reloj de arena de 2 horas",
-     "price": 101,
+     "price": 102,
      "orig": "94 EUR",
      "rating": 4.9,
      "reviews": 2646,
@@ -1124,7 +1079,7 @@
     {
      "name": "Centro Espacial Kennedy con transporte desde Orlando y Kissimmee",
      "price": 91,
-     "orig": "84 EUR",
+     "orig": "85 EUR",
      "rating": 4.9,
      "reviews": 1604,
      "url": null,
@@ -1136,15 +1091,15 @@
      "orig": "82 USD",
      "rating": 4.6,
      "reviews": 40649,
-     "url": "https://www.tickadoo.com/es/orlando/kennedy-space-center-florida-admission-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=84b09767-8f31-48e1-8b8f-c82c4cf1a389",
+     "url": "https://www.tickadoo.com/es/orlando/kennedy-space-center-florida-admission-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=243cb777-0611-4739-90c8-e0152c9d3a2a",
      "src": "tickadoo"
     },
     {
      "name": "Combo: recorrido en autobús turístico por Orlando + entradas al Centro Espacial Kennedy",
-     "price": 86,
+     "price": 87,
      "orig": "80 EUR",
      "rating": 4.6,
-     "reviews": 34501,
+     "reviews": 34504,
      "url": null,
      "src": "piqod"
     },
@@ -1154,24 +1109,24 @@
      "orig": "114 USD",
      "rating": 4.5,
      "reviews": 6312,
-     "url": "https://www.tickadoo.com/es/orlando/kennedy-space-center-guided-explore-tour-tickets-orlando?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=84b09767-8f31-48e1-8b8f-c82c4cf1a389",
+     "url": "https://www.tickadoo.com/es/orlando/kennedy-space-center-guided-explore-tour-tickets-orlando?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=243cb777-0611-4739-90c8-e0152c9d3a2a",
      "src": "tickadoo"
     },
     {
      "name": "Combo: Centro Espacial Kennedy + Entradas WonderWorks Orlando",
-     "price": 117,
-     "orig": "108 EUR",
+     "price": 118,
+     "orig": "109 EUR",
      "rating": 4.5,
-     "reviews": 36416,
+     "reviews": 36419,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Combo: Entradas al Centro Espacial Kennedy + Paquete de 3 atracciones de ICON Park",
-     "price": 127,
-     "orig": "118 EUR",
+     "price": 128,
+     "orig": "119 EUR",
      "rating": 4.5,
-     "reviews": 35980,
+     "reviews": 35983,
      "url": null,
      "src": "piqod"
     },
@@ -1181,13 +1136,13 @@
      "orig": "239 USD",
      "rating": 4.5,
      "reviews": 2252,
-     "url": "https://www.tickadoo.com/es/orlando/orlando-all-inclusive-pass-kennedy-space-center-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=84b09767-8f31-48e1-8b8f-c82c4cf1a389",
+     "url": "https://www.tickadoo.com/es/orlando/orlando-all-inclusive-pass-kennedy-space-center-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=243cb777-0611-4739-90c8-e0152c9d3a2a",
      "src": "tickadoo"
     },
     {
      "name": "Pase todo incluido Go City Orlando: 30 atracciones, incluido el Centro Espacial Kennedy",
-     "price": 240,
-     "orig": "222 EUR",
+     "price": 242,
+     "orig": "224 EUR",
      "rating": 4.5,
      "reviews": 2252,
      "url": null,
@@ -1199,7 +1154,7 @@
      "orig": "37 USD",
      "rating": 4.9,
      "reviews": 1327,
-     "url": "https://www.tickadoo.com/es/orlando/everglades-airboat-wildlife-park-tour-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=84b09767-8f31-48e1-8b8f-c82c4cf1a389",
+     "url": "https://www.tickadoo.com/es/orlando/everglades-airboat-wildlife-park-tour-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=243cb777-0611-4739-90c8-e0152c9d3a2a",
      "src": "tickadoo"
     }
    ]
@@ -1607,70 +1562,53 @@
     {
      "month": "2027-05",
      "flight": {
-      "date": "2027-05-04",
-      "return": "2027-05-11",
+      "date": "2027-05-02",
+      "return": "2027-05-09",
       "price": 390,
       "sources": {
        "fli": 390
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-05-04%20through%202027-05-11",
-      "seen": "2026-12-16T18:55+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-05-02%20through%202027-05-09",
+      "seen": "2026-12-17T15:04+00:00"
      },
      "days": {
-      "2027-05-04": 390,
-      "2027-05-07": 390,
-      "2027-05-08": 390,
-      "2027-05-12": 390,
-      "2027-05-29": 390,
-      "2027-05-30": 413
+      "2027-05-02": 390,
+      "2027-05-04": 390
      },
-     "alt": {
-      "4": {
-       "date": "2027-05-07",
-       "return": "2027-05-11",
-       "price": 390,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-05-07%20through%202027-05-11"
-      },
-      "10": {
-       "date": "2027-05-02",
-       "return": "2027-05-12",
-       "price": 390,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-05-02%20through%202027-05-12"
-      }
-     },
+     "alt": {},
      "hotels": [
       {
-       "name": "Kent Hotel",
-       "total": 1173,
+       "name": "James Hotel",
+       "total": 995,
        "rating": 4.0,
-       "reviews": 2424,
-       "url": "https://www.booking.com/hotel/us/the-kent.html?checkin=2027-05-04&checkout=2027-05-11&group_adults=4",
+       "reviews": 104,
+       "url": "https://www.agoda.com/james-hotel/hotel/all/miami-beach-fl-us.html",
        "src": "trvl"
       },
       {
-       "name": "Nine20 Collins Apartments By Lowkl",
-       "total": 1182,
-       "rating": 4.3,
-       "reviews": 1721,
-       "url": "https://www.google.com/travel/hotels/entity/ChcIt8ODwcX057hUGgsvZy8xdGRrbjBneRAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAFGAQSBwjrDxAFGAsYBzICEAAqCwoHOgNVU0QgARoA",
-       "src": "viajante"
+       "name": "Hotel Belleza",
+       "total": 1323,
+       "rating": 4.2,
+       "reviews": 261,
+       "url": "https://www.agoda.com/hotel-belleza_2/hotel/miami-beach-fl-us.html",
+       "src": "trvl"
       },
       {
-       "name": "Alamo Hotel",
-       "total": 1339,
-       "rating": 4.7,
-       "reviews": 314,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIrcbxi8Xh37C-ARoNL2cvMTF5a2c2dzA0chAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAFGAQSBwjrDxAFGAsYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Westover Arms Hotel",
+       "total": 1419,
+       "rating": 4.0,
+       "reviews": 322,
+       "url": "https://www.google.com/travel/hotels/entity/ChkI3b70q6nJ2p9PGg0vZy8xMWI2amdqeWRjEAE?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAFGAISBwjrDxAFGAkYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ],
      "car": {
       "small": {
-       "price": 82,
+       "price": 81,
        "name": "Nissan Versa (Intermediate)",
        "provider": "Colusa Rent a Car",
-       "url": "https://mcp.octotrip.app/rental-cars/r/d0d6c5ca-4957-4f49-ad12-4ba1f56bfc0f-HB2E?c=26072&p=2203&d=2203&pt=2027-05-04T12%3A00%3A00&dt=2027-05-11T12%3A00%3A00&r=EN&a=30&h=fe6d0224130f0d22d7856ca1707b712c&l=en&t=MIA",
+       "url": "https://mcp.octotrip.app/rental-cars/r/1d7d2b7c-fd5f-43c6-832c-1d5a9dc637b1-EJUD?c=26072&p=2203&d=2203&pt=2027-05-02T12%3A00%3A00&dt=2027-05-09T12%3A00%3A00&r=EN&a=30&h=fe6d0224130f0d22d7856ca1707b712c&l=en&t=MIA",
        "seats": 5,
        "free_cancel": true
       },
@@ -1678,7 +1616,7 @@
        "price": 208,
        "name": "Chrysler Voyager (Mini)",
        "provider": "Zezgo",
-       "url": "https://mcp.octotrip.app/rental-cars/r/d0d6c5ca-4957-4f49-ad12-4ba1f56bfc0f-F7DF?c=6067&p=2203&d=2203&pt=2027-05-04T12%3A00%3A00&dt=2027-05-11T12%3A00%3A00&r=EN&a=30&h=6f205de49235f94dd12f5822b9231890&l=en&t=MIA",
+       "url": "https://mcp.octotrip.app/rental-cars/r/1d7d2b7c-fd5f-43c6-832c-1d5a9dc637b1-3ANJ?c=6067&p=2203&d=2203&pt=2027-05-02T12%3A00%3A00&dt=2027-05-09T12%3A00%3A00&r=EN&a=30&h=66b80e21e6a29493158575e0f434af4b&l=en&t=MIA",
        "seats": 7,
        "free_cancel": true
       }
@@ -1836,35 +1774,36 @@
     {
      "month": "2027-08",
      "flight": {
-      "date": "2027-08-09",
-      "return": "2027-08-16",
+      "date": "2027-08-12",
+      "return": "2027-08-19",
       "price": 435,
       "sources": {
        "fli": 435
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-08-09%20through%202027-08-16",
-      "seen": "2026-12-16T18:55+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-08-12%20through%202027-08-19",
+      "seen": "2026-12-17T15:04+00:00"
      },
      "days": {
-      "2027-08-09": 435,
-      "2027-08-14": 435,
-      "2027-08-21": 435,
-      "2027-08-22": 435,
-      "2027-08-29": 435
+      "2027-08-03": 439,
+      "2027-08-05": 489,
+      "2027-08-12": 435,
+      "2027-08-20": 435,
+      "2027-08-23": 435,
+      "2027-08-27": 435
      },
      "alt": {
       "4": {
-       "date": "2027-08-11",
-       "return": "2027-08-15",
+       "date": "2027-08-09",
+       "return": "2027-08-13",
        "price": 435,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-08-11%20through%202027-08-15"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-08-09%20through%202027-08-13"
       },
       "10": {
-       "date": "2027-08-09",
-       "return": "2027-08-19",
+       "date": "2027-08-13",
+       "return": "2027-08-23",
        "price": 435,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-08-09%20through%202027-08-19"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-08-13%20through%202027-08-23"
       }
      },
      "hotels": [
@@ -1872,24 +1811,24 @@
        "name": "Hotel Belleza",
        "total": 921,
        "rating": 4.2,
-       "reviews": 261,
+       "reviews": 262,
        "url": "https://www.agoda.com/hotel-belleza_2/hotel/miami-beach-fl-us.html",
        "src": "trvl"
       },
       {
-       "name": "Nine20 Collins Apartments By Lowkl",
-       "total": 922,
-       "rating": 4.3,
-       "reviews": 1721,
-       "url": "https://www.google.com/travel/hotels/entity/ChcIt8ODwcX057hUGgsvZy8xdGRrbjBneRAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAkSBwjrDxAIGBAYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Alamo Hotel",
+       "total": 927,
+       "rating": 4.7,
+       "reviews": 314,
+       "url": "https://www.google.com/travel/hotels/entity/ChoIrcbxi8Xh37C-ARoNL2cvMTF5a2c2dzA0chAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAwSBwjrDxAIGBMYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
-       "name": "Alamo Hotel",
-       "total": 929,
-       "rating": 4.7,
-       "reviews": 314,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIrcbxi8Xh37C-ARoNL2cvMTF5a2c2dzA0chAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAkSBwjrDxAIGBAYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Villa Italia By At Mine Hospitality",
+       "total": 1131,
+       "rating": 4.4,
+       "reviews": 725,
+       "url": "https://www.google.com/travel/hotels/entity/ChcI5vXm9ZXj9_ZEGgsvZy8xdGhobDlucRAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAwSBwjrDxAIGBMYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ],
@@ -1898,15 +1837,15 @@
        "price": 166,
        "name": "Nissan Sentra (Intermediate)",
        "provider": "Zezgo",
-       "url": "https://mcp.octotrip.app/rental-cars/r/a4dcda06-68a3-4275-be5a-bac7cd9073b8-QYT8?c=6067&p=2203&d=2203&pt=2027-08-09T12%3A00%3A00&dt=2027-08-16T12%3A00%3A00&r=EN&a=30&h=9fefb371d240a5c7ff87eeec4fc0cc4a&l=en&t=MIA",
+       "url": "https://mcp.octotrip.app/rental-cars/r/3e84f09e-cef2-43d2-bb58-2d086e05bea4-XXZU?c=6067&p=2203&d=2203&pt=2027-08-12T12%3A00%3A00&dt=2027-08-19T12%3A00%3A00&r=EN&a=30&h=231c172d12dda54b46ed10a42f926421&l=en&t=MIA",
        "seats": 5,
        "free_cancel": true
       },
       "van": {
-       "price": 208,
-       "name": "Chrysler Voyager (Mini)",
-       "provider": "Zezgo",
-       "url": "https://mcp.octotrip.app/rental-cars/r/a4dcda06-68a3-4275-be5a-bac7cd9073b8-FLFQ?c=6067&p=2203&d=2203&pt=2027-08-09T12%3A00%3A00&dt=2027-08-16T12%3A00%3A00&r=EN&a=30&h=6f205de49235f94dd12f5822b9231890&l=en&t=MIA",
+       "price": 727,
+       "name": "Nissan Pathfinder (Premium)",
+       "provider": "Surprice",
+       "url": "https://mcp.octotrip.app/rental-cars/r/3e84f09e-cef2-43d2-bb58-2d086e05bea4-L2L9?c=87835&p=2203&d=2203&pt=2027-08-12T12%3A00%3A00&dt=2027-08-19T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MIA",
        "seats": 7,
        "free_cancel": true
       }
@@ -1915,53 +1854,60 @@
     {
      "month": "2027-09",
      "flight": {
-      "date": "2027-09-04",
-      "return": "2027-09-11",
+      "date": "2027-09-12",
+      "return": "2027-09-19",
       "price": 435,
       "sources": {
        "fli": 435
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-09-04%20through%202027-09-11",
-      "seen": "2026-12-16T18:55+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-09-12%20through%202027-09-19",
+      "seen": "2026-12-17T15:04+00:00"
      },
      "days": {
-      "2027-09-04": 435,
-      "2027-09-11": 435,
-      "2027-09-13": 435
+      "2027-09-12": 435,
+      "2027-09-21": 435,
+      "2027-09-24": 435,
+      "2027-09-25": 435
      },
      "alt": {
-      "10": {
+      "4": {
        "date": "2027-09-12",
-       "return": "2027-09-22",
+       "return": "2027-09-16",
        "price": 435,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-09-12%20through%202027-09-22"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-09-12%20through%202027-09-16"
+      },
+      "10": {
+       "date": "2027-09-22",
+       "return": "2027-10-02",
+       "price": 435,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-09-22%20through%202027-10-02"
       }
      },
      "hotels": [
       {
        "name": "Nine20 Collins Apartments By Lowkl",
-       "total": 812,
+       "total": 800,
        "rating": 4.3,
-       "reviews": 1721,
-       "url": "https://www.google.com/travel/hotels/entity/ChcIt8ODwcX057hUGgsvZy8xdGRrbjBneRAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAQSBwjrDxAJGAsYBzICEAAqCwoHOgNVU0QgARoA",
-       "src": "viajante"
-      },
-      {
-       "name": "Hotel Reserva Meridian Miami Beach",
-       "total": 876,
-       "rating": 4.7,
-       "reviews": 331,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIrrz6uuys9L8XGg0vZy8xMXluY3AwaGtzEAE?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAQSBwjrDxAJGAsYBzICEAAqCwoHOgNVU0QgARoA",
+       "reviews": 1725,
+       "url": "https://www.google.com/travel/hotels/entity/ChcIt8ODwcX057hUGgsvZy8xdGRrbjBneRAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAwSBwjrDxAJGBMYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Kent Hotel",
-       "total": 879,
+       "total": 870,
        "rating": 4.0,
        "reviews": 2424,
-       "url": "https://www.booking.com/hotel/us/the-kent.html?checkin=2027-09-04&checkout=2027-09-11&group_adults=4",
+       "url": "https://www.booking.com/hotel/us/the-kent.html?checkin=2027-09-12&checkout=2027-09-19&group_adults=4",
        "src": "trvl"
+      },
+      {
+       "name": "Hotel Reserva Meridian Miami Beach",
+       "total": 873,
+       "rating": 4.7,
+       "reviews": 332,
+       "url": "https://www.google.com/travel/hotels/entity/ChkIrrz6uuys9L8XGg0vZy8xMXluY3AwaGtzEAE?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAwSBwjrDxAJGBMYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       }
      ],
      "car": {
@@ -1969,7 +1915,7 @@
        "price": 166,
        "name": "Nissan Sentra (Intermediate)",
        "provider": "Zezgo",
-       "url": "https://mcp.octotrip.app/rental-cars/r/88093506-684a-40c3-8af4-ce5cbf96de81-V2PB?c=6067&p=2203&d=2203&pt=2027-09-04T12%3A00%3A00&dt=2027-09-11T12%3A00%3A00&r=EN&a=30&h=9fefb371d240a5c7ff87eeec4fc0cc4a&l=en&t=MIA",
+       "url": "https://mcp.octotrip.app/rental-cars/r/28a34acb-cc39-4663-af18-d158b6b69510-E9NP?c=6067&p=2203&d=2203&pt=2027-09-12T12%3A00%3A00&dt=2027-09-19T12%3A00%3A00&r=EN&a=30&h=231c172d12dda54b46ed10a42f926421&l=en&t=MIA",
        "seats": 5,
        "free_cancel": true
       },
@@ -1977,7 +1923,7 @@
        "price": 672,
        "name": "Nissan Pathfinder (Premium)",
        "provider": "Surprice",
-       "url": "https://mcp.octotrip.app/rental-cars/r/88093506-684a-40c3-8af4-ce5cbf96de81-MUDV?c=87835&p=2203&d=2203&pt=2027-09-04T12%3A00%3A00&dt=2027-09-11T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MIA",
+       "url": "https://mcp.octotrip.app/rental-cars/r/28a34acb-cc39-4663-af18-d158b6b69510-X3AW?c=87835&p=2203&d=2203&pt=2027-09-12T12%3A00%3A00&dt=2027-09-19T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MIA",
        "seats": 7,
        "free_cancel": true
       }
@@ -1986,58 +1932,62 @@
     {
      "month": "2027-10",
      "flight": {
-      "date": "2027-10-04",
-      "return": "2027-10-11",
+      "date": "2027-10-06",
+      "return": "2027-10-13",
       "price": 435,
       "sources": {
        "fli": 435
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-10-04%20through%202027-10-11",
-      "seen": "2026-12-16T18:55+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-10-06%20through%202027-10-13",
+      "seen": "2026-12-17T15:04+00:00"
      },
      "days": {
-      "2027-10-04": 435,
-      "2027-10-18": 435,
-      "2027-10-28": 435
+      "2027-10-06": 435,
+      "2027-10-07": 435,
+      "2027-10-15": 435,
+      "2027-10-16": 435,
+      "2027-10-20": 435,
+      "2027-10-26": 435,
+      "2027-10-27": 435
      },
      "alt": {
       "4": {
-       "date": "2027-10-28",
-       "return": "2027-11-01",
+       "date": "2027-10-03",
+       "return": "2027-10-07",
        "price": 435,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-10-28%20through%202027-11-01"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-10-03%20through%202027-10-07"
       },
       "10": {
-       "date": "2027-10-03",
-       "return": "2027-10-13",
+       "date": "2027-10-11",
+       "return": "2027-10-21",
        "price": 435,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-10-03%20through%202027-10-13"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-10-11%20through%202027-10-21"
       }
      },
      "hotels": [
       {
        "name": "Alamo Hotel",
-       "total": 827,
+       "total": 829,
        "rating": 4.7,
        "reviews": 314,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIrcbxi8Xh37C-ARoNL2cvMTF5a2c2dzA0chAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAQSBwjrDxAKGAsYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChoIrcbxi8Xh37C-ARoNL2cvMTF5a2c2dzA0chAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAYSBwjrDxAKGA0YBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Nine20 Collins Apartments By Lowkl",
-       "total": 935,
+       "total": 954,
        "rating": 4.3,
-       "reviews": 1721,
-       "url": "https://www.google.com/travel/hotels/entity/ChcIt8ODwcX057hUGgsvZy8xdGRrbjBneRAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAQSBwjrDxAKGAsYBzICEAAqCwoHOgNVU0QgARoA",
+       "reviews": 1726,
+       "url": "https://www.google.com/travel/hotels/entity/ChcIt8ODwcX057hUGgsvZy8xdGRrbjBneRAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAYSBwjrDxAKGA0YBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Drexel Apts By At Mine Hospitality",
-       "total": 950,
+       "total": 976,
        "rating": 4.3,
        "reviews": 136,
-       "url": "https://www.booking.com/hotel/us/drexel-apts-by-at-mine-hospitality.html?checkin=2027-10-04&checkout=2027-10-11&group_adults=4",
+       "url": "https://www.booking.com/hotel/us/drexel-apts-by-at-mine-hospitality.html?checkin=2027-10-06&checkout=2027-10-13&group_adults=4",
        "src": "trvl"
       }
      ],
@@ -2046,7 +1996,7 @@
        "price": 173,
        "name": "Nissan Versa (Compact)",
        "provider": "Zezgo",
-       "url": "https://mcp.octotrip.app/rental-cars/r/f836a7e7-a674-46aa-b15d-b83f4b79f81f-S9VF?c=6067&p=2203&d=2203&pt=2027-10-04T12%3A00%3A00&dt=2027-10-11T12%3A00%3A00&r=EN&a=30&h=36a6509484b978de766ea4ab4768c6ba&l=en&t=MIA",
+       "url": "https://mcp.octotrip.app/rental-cars/r/3c79fde7-5d92-4f4a-a6ec-acf8c925819d-FBVD?c=6067&p=2203&d=2203&pt=2027-10-06T12%3A00%3A00&dt=2027-10-13T12%3A00%3A00&r=EN&a=30&h=592eccb853a1466bc3be1dc0fda5e9d1&l=en&t=MIA",
        "seats": 5,
        "free_cancel": true
       },
@@ -2054,7 +2004,7 @@
        "price": 654,
        "name": "Nissan Pathfinder (Premium)",
        "provider": "Surprice",
-       "url": "https://mcp.octotrip.app/rental-cars/r/f836a7e7-a674-46aa-b15d-b83f4b79f81f-SG3Q?c=87835&p=2203&d=2203&pt=2027-10-04T12%3A00%3A00&dt=2027-10-11T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MIA",
+       "url": "https://mcp.octotrip.app/rental-cars/r/3c79fde7-5d92-4f4a-a6ec-acf8c925819d-B52N?c=87835&p=2203&d=2203&pt=2027-10-06T12%3A00%3A00&dt=2027-10-13T12%3A00%3A00&r=EN&a=30&h=46e2bc81a7fbfafc235ef73ea431e1cd&l=en&t=MIA",
        "seats": 7,
        "free_cancel": true
       }
@@ -2063,45 +2013,56 @@
     {
      "month": "2027-11",
      "flight": {
-      "date": "2027-11-01",
-      "return": "2027-11-08",
+      "date": "2027-11-03",
+      "return": "2027-11-10",
       "price": 435,
       "sources": {
        "fli": 435
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-11-01%20through%202027-11-08",
-      "seen": "2026-12-16T03:43+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-11-03%20through%202027-11-10",
+      "seen": "2026-12-17T15:04+00:00"
      },
      "days": {
-      "2027-11-01": 435,
-      "2027-11-02": 435,
       "2027-11-03": 435
      },
-     "alt": {},
+     "alt": {
+      "4": {
+       "date": "2027-11-01",
+       "return": "2027-11-05",
+       "price": 435,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-11-01%20through%202027-11-05"
+      },
+      "10": {
+       "date": "2027-11-02",
+       "return": "2027-11-12",
+       "price": 435,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MIA%20on%202027-11-02%20through%202027-11-12"
+      }
+     },
      "hotels": [
       {
        "name": "Alamo Hotel",
-       "total": 962,
+       "total": 978,
        "rating": 4.7,
        "reviews": 314,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIrcbxi8Xh37C-ARoNL2cvMTF5a2c2dzA0chAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxALGAESBwjrDxALGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChoIrcbxi8Xh37C-ARoNL2cvMTF5a2c2dzA0chAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxALGAMSBwjrDxALGAoYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Nine20 Collins Apartments By Lowkl",
-       "total": 1083,
+       "total": 1099,
        "rating": 4.3,
-       "reviews": 1721,
-       "url": "https://www.google.com/travel/hotels/entity/ChcIt8ODwcX057hUGgsvZy8xdGRrbjBneRAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxALGAESBwjrDxALGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "reviews": 1726,
+       "url": "https://www.google.com/travel/hotels/entity/ChcIt8ODwcX057hUGgsvZy8xdGRrbjBneRAB?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxALGAMSBwjrDxALGAoYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Life House, South of Fifth",
-       "total": 1180,
+       "total": 1231,
        "rating": 4.5,
        "reviews": 288,
-       "url": "https://www.google.com/travel/hotels/entity/ChkI4LLS1vfur799Gg0vZy8xMWZmZ3YzeThuEAE?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxALGAESBwjrDxALGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChkI4LLS1vfur799Gg0vZy8xMWZmZ3YzeThuEAE?q=Miami+Beach%2C+FL+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxALGAMSBwjrDxALGAoYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ],
@@ -2110,7 +2071,7 @@
        "price": 173,
        "name": "Nissan Versa (Compact)",
        "provider": "Zezgo",
-       "url": "https://mcp.octotrip.app/rental-cars/r/6f173ac4-08f1-4a92-8a87-30935d7b91bd-DZUX?c=6067&p=2203&d=2203&pt=2027-11-01T12%3A00%3A00&dt=2027-11-08T12%3A00%3A00&r=EN&a=30&h=36a6509484b978de766ea4ab4768c6ba&l=en&t=MIA",
+       "url": "https://mcp.octotrip.app/rental-cars/r/73a08d53-eb3c-4577-9787-1f33e83ca4df-A8LP?c=6067&p=2203&d=2203&pt=2027-11-03T12%3A00%3A00&dt=2027-11-10T12%3A00%3A00&r=EN&a=30&h=592eccb853a1466bc3be1dc0fda5e9d1&l=en&t=MIA",
        "seats": 5,
        "free_cancel": true
       },
@@ -2118,7 +2079,7 @@
        "price": 639,
        "name": "Ford Explorer (Standard Elite)",
        "provider": "Budget",
-       "url": "https://mcp.octotrip.app/rental-cars/r/6f173ac4-08f1-4a92-8a87-30935d7b91bd-VTDZ?c=25874&p=2203&d=2203&pt=2027-11-01T12%3A00%3A00&dt=2027-11-08T12%3A00%3A00&r=EN&a=30&h=bff3ac6f91c5b1fb44ead38bb9d3faa5&l=en&t=MIA",
+       "url": "https://mcp.octotrip.app/rental-cars/r/73a08d53-eb3c-4577-9787-1f33e83ca4df-TEWD?c=25874&p=2203&d=2203&pt=2027-11-03T12%3A00%3A00&dt=2027-11-10T12%3A00%3A00&r=EN&a=30&h=bff3ac6f91c5b1fb44ead38bb9d3faa5&l=en&t=MIA",
        "seats": 7,
        "free_cancel": true
       }
@@ -2128,7 +2089,7 @@
    "activities": [
     {
      "name": "Alquiler de barco privado en Miami: visitas turísticas, puesta de sol y banco de arena",
-     "price": 183,
+     "price": 184,
      "orig": "170 EUR",
      "rating": 5.0,
      "reviews": 2326,
@@ -2137,8 +2098,8 @@
     },
     {
      "name": "Tour privado en barco de 2 horas por Miami: Bahía de Miami y Skyline",
-     "price": 45,
-     "orig": "42 EUR",
+     "price": 53,
+     "orig": "49 EUR",
      "rating": 4.9,
      "reviews": 4159,
      "url": null,
@@ -2149,22 +2110,22 @@
      "price": 72,
      "orig": "66 EUR",
      "rating": 4.9,
-     "reviews": 10141,
+     "reviews": 10143,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Recorrido a pie oficial por el Art Déco de la Miami Design Preservation League",
      "price": 51,
-     "orig": "47 EUR",
+     "orig": "48 EUR",
      "rating": 4.9,
-     "reviews": 1756,
+     "reviews": 1757,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Tour en grupo pequeño en carrito de golf Wynwood Graffiti",
-     "price": 41,
+     "price": 42,
      "orig": "38 EUR",
      "rating": 4.9,
      "reviews": 1744,
@@ -2173,7 +2134,7 @@
     },
     {
      "name": "Tour privado en barco por Miami con capitán experimentado y champán",
-     "price": 101,
+     "price": 102,
      "orig": "94 EUR",
      "rating": 4.9,
      "reviews": 1695,
@@ -2181,9 +2142,9 @@
      "src": "piqod"
     },
     {
-     "name": "Tour privado de 2 horas por Miami con vistas al río Miami y a la ciudad",
-     "price": 80,
-     "orig": "74 EUR",
+     "name": "Tour privado de 2 horas por Miami con vistas al río Miami y la ciudad",
+     "price": 95,
+     "orig": "88 EUR",
      "rating": 4.9,
      "reviews": 1638,
      "url": null,
@@ -2204,7 +2165,7 @@
      "orig": "79 USD",
      "rating": 4.4,
      "reviews": 2032,
-     "url": "https://www.tickadoo.com/es/miami/explorer-pass-attractions-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=2bcb9405-6b89-4c58-becb-ffd12bbbbf0d",
+     "url": "https://www.tickadoo.com/es/miami/explorer-pass-attractions-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=d240f1b3-afbc-4057-885a-44f0d7cd02a5",
      "src": "tickadoo"
     },
     {
@@ -2231,7 +2192,7 @@
      "orig": "35 USD",
      "rating": 4.5,
      "reviews": 1648,
-     "url": "https://www.tickadoo.com/es/miami/sunset-cruise-biscayne-bay-tour-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=2bcb9405-6b89-4c58-becb-ffd12bbbbf0d",
+     "url": "https://www.tickadoo.com/es/miami/sunset-cruise-biscayne-bay-tour-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=d240f1b3-afbc-4057-885a-44f0d7cd02a5",
      "src": "tickadoo"
     }
    ]
@@ -2823,36 +2784,31 @@
     {
      "month": "2027-07",
      "flight": {
-      "date": "2027-07-01",
-      "return": "2027-07-08",
+      "date": "2027-07-25",
+      "return": "2027-08-01",
       "price": 666,
       "sources": {
        "fli": 666
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LAX%20on%202027-07-01%20through%202027-07-08",
-      "seen": "2026-12-16T18:55+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LAX%20on%202027-07-25%20through%202027-08-01",
+      "seen": "2026-12-17T15:03+00:00"
      },
      "days": {
-      "2027-07-01": 666,
-      "2027-07-04": 666,
-      "2027-07-08": 667,
-      "2027-07-14": 666,
-      "2027-07-15": 666,
       "2027-07-25": 666
      },
      "alt": {
       "4": {
-       "date": "2027-07-23",
-       "return": "2027-07-27",
+       "date": "2027-07-10",
+       "return": "2027-07-14",
        "price": 666,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LAX%20on%202027-07-23%20through%202027-07-27"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LAX%20on%202027-07-10%20through%202027-07-14"
       },
       "10": {
-       "date": "2027-07-26",
-       "return": "2027-08-05",
+       "date": "2027-07-09",
+       "return": "2027-07-19",
        "price": 666,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LAX%20on%202027-07-26%20through%202027-08-05"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LAX%20on%202027-07-09%20through%202027-07-19"
       }
      },
      "hotels": [
@@ -2866,18 +2822,18 @@
       },
       {
        "name": "Candlewood Suites Anaheim - Resort Area by IHG",
-       "total": 1043,
+       "total": 1068,
        "rating": 4.3,
-       "reviews": 293,
-       "url": "https://www.booking.com/hotel/us/candlewood-suites-anaheim-resort-area.html?checkin=2027-07-01&checkout=2027-07-08&group_adults=4",
+       "reviews": 4962,
+       "url": "https://www.agoda.com/candlewood-suites-anaheim-resort-area/hotel/los-angeles-ca-us.html",
        "src": "trvl"
       },
       {
-       "name": "Clarion Hotel Anaheim Resort",
-       "total": 1078,
+       "name": "Travelodge Inn & Suites by Wyndham Anaheim on Disneyland Dr",
+       "total": 1086,
        "rating": 4.0,
-       "reviews": 264,
-       "url": "https://www.agoda.com/clarion-hotel-anaheim-resort_2/hotel/los-angeles-ca-us.html",
+       "reviews": 7611,
+       "url": "https://www.agoda.com/travelodge-inn-suites-by-wyndham-anaheim-on-disneyland-dr/hotel/los-angeles-ca-us.html",
        "src": "trvl"
       }
      ],
@@ -2886,15 +2842,15 @@
        "price": 262,
        "name": "Nissan Versa (Compact)",
        "provider": "Zezgo",
-       "url": "https://mcp.octotrip.app/rental-cars/r/1f2d507e-71c1-4ec8-a579-084f9285b58a-5RNQ?c=6067&p=4798&d=4798&pt=2027-07-01T12%3A00%3A00&dt=2027-07-08T12%3A00%3A00&r=EN&a=30&h=36a6509484b978de766ea4ab4768c6ba&l=en&t=LAX",
+       "url": "https://mcp.octotrip.app/rental-cars/r/d36fed42-3416-4622-b5c6-42d425748afb-JQQH?c=6067&p=4798&d=4798&pt=2027-07-25T12%3A00%3A00&dt=2027-08-01T12%3A00%3A00&r=EN&a=30&h=592eccb853a1466bc3be1dc0fda5e9d1&l=en&t=LAX",
        "seats": 5,
        "free_cancel": true
       },
       "van": {
-       "price": 818,
+       "price": 780,
        "name": "Ford Explorer (Standard Elite)",
        "provider": "Budget",
-       "url": "https://mcp.octotrip.app/rental-cars/r/1f2d507e-71c1-4ec8-a579-084f9285b58a-2PCT?c=25874&p=4798&d=4798&pt=2027-07-01T12%3A00%3A00&dt=2027-07-08T12%3A00%3A00&r=EN&a=30&h=bff3ac6f91c5b1fb44ead38bb9d3faa5&l=en&t=LAX",
+       "url": "https://mcp.octotrip.app/rental-cars/r/d36fed42-3416-4622-b5c6-42d425748afb-HFHM?c=25874&p=4798&d=4798&pt=2027-07-25T12%3A00%3A00&dt=2027-08-01T12%3A00%3A00&r=EN&a=30&h=bff3ac6f91c5b1fb44ead38bb9d3faa5&l=en&t=LAX",
        "seats": 7,
        "free_cancel": true
       }
@@ -3218,9 +3174,9 @@
     {
      "name": "Visita guiada por la ciudad con 4 paradas y tiempo libre.",
      "price": 57,
-     "orig": "52 EUR",
+     "orig": "53 EUR",
      "rating": 4.9,
-     "reviews": 2323,
+     "reviews": 2324,
      "url": null,
      "src": "piqod"
     },
@@ -3236,7 +3192,7 @@
     {
      "name": "Caminata por el cartel de Hollywood de Los Ángeles: guía delantera, trasera y experta",
      "price": 30,
-     "orig": "27 EUR",
+     "orig": "28 EUR",
      "rating": 4.9,
      "reviews": 1637,
      "url": null,
@@ -3248,7 +3204,7 @@
      "orig": "99 USD",
      "rating": 4.5,
      "reviews": 2243,
-     "url": "https://www.tickadoo.com/los-angeles/los-angeles-go-city-all-inclusive-pass-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=f7a7c38a-1485-4ed5-87db-0f3f5c7b7e51",
+     "url": "https://www.tickadoo.com/los-angeles/los-angeles-go-city-all-inclusive-pass-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=99e9ec62-801d-45f5-b87b-f0b4aa0f53fa",
      "src": "tickadoo"
     },
     {
@@ -3265,7 +3221,7 @@
      "price": 20,
      "orig": "18 EUR",
      "rating": 4.9,
-     "reviews": 1113,
+     "reviews": 1112,
      "url": null,
      "src": "piqod"
     },
@@ -3289,8 +3245,8 @@
     },
     {
      "name": "estudios universales de hollywood",
-     "price": 134,
-     "orig": "124 EUR",
+     "price": 135,
+     "orig": "125 EUR",
      "rating": 4.6,
      "reviews": 1001,
      "url": null,
@@ -3302,7 +3258,7 @@
      "orig": "100 USD",
      "rating": 4.8,
      "reviews": 701,
-     "url": "https://www.tickadoo.com/es/los-angeles/los-angeles-universal-studios-hollywood-entry-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=f7a7c38a-1485-4ed5-87db-0f3f5c7b7e51",
+     "url": "https://www.tickadoo.com/es/los-angeles/los-angeles-universal-studios-hollywood-entry-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=99e9ec62-801d-45f5-b87b-f0b4aa0f53fa",
      "src": "tickadoo"
     },
     {
@@ -3856,175 +3812,91 @@
     {
      "month": "2027-08",
      "flight": {
-      "date": "2027-08-05",
-      "return": "2027-08-12",
+      "date": "2027-08-13",
+      "return": "2027-08-20",
       "price": 468,
       "sources": {
        "fli": 468
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-08-05%20through%202027-08-12",
-      "seen": "2026-12-16T18:55+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-08-13%20through%202027-08-20",
+      "seen": "2026-12-17T15:03+00:00"
      },
      "days": {
-      "2027-08-05": 468
+      "2027-08-13": 468,
+      "2027-08-31": 468
      },
-     "alt": {},
+     "alt": {
+      "4": {
+       "date": "2027-08-06",
+       "return": "2027-08-10",
+       "price": 468,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-08-06%20through%202027-08-10"
+      },
+      "10": {
+       "date": "2027-08-27",
+       "return": "2027-09-06",
+       "price": 468,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-08-27%20through%202027-09-06"
+      }
+     },
      "hotels": [
       {
-       "name": "Highbridge Hotel",
-       "total": 1665,
-       "rating": 4.5,
-       "reviews": 531,
-       "url": "https://www.google.com/travel/hotels/entity/ChkI8cnE6eiIyOBuGg0vZy8xMXR0NnJuNXJ3EAE?q=Manhattan%2C+New+York+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAUSBwjrDxAIGAwYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Comfort Inn & Suites",
+       "total": 1739,
+       "rating": 4.0,
+       "reviews": 1071,
+       "url": "https://www.google.com/travel/hotels/entity/ChoI4PL88aurqcSyARoNL2cvMTFnN19jcW1rbRAB?q=Manhattan%2C+New+York+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGA0SBwjrDxAIGBQYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
-       "name": "Courtyard New York Downtown Manhattan/Financial District",
-       "total": 1679,
-       "rating": 4.0,
-       "reviews": 2187,
-       "url": "https://www.booking.com/hotel/us/courtyard-new-york-downtown-manhattan-financial-district.html?checkin=2027-08-05&checkout=2027-08-12&group_adults=4",
-       "src": "trvl"
+       "name": "Homewood Suites by Hilton Edgewater-NYC Area",
+       "total": 1742,
+       "rating": 4.3,
+       "reviews": 962,
+       "url": "https://www.google.com/travel/hotels/entity/ChcI0fSrmonPkuAfGgsvZy8xdGdmNDQ2cRAB?q=Manhattan%2C+New+York+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGA0SBwjrDxAIGBQYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       },
       {
-       "name": "Aloft by Marriott Manhattan Downtown - Financial District",
-       "total": 1700,
-       "rating": 4.0,
-       "reviews": 1288,
-       "url": "https://www.booking.com/hotel/us/aloft-manhattan-downtown-financial-district.html?checkin=2027-08-05&checkout=2027-08-12&group_adults=4",
-       "src": "trvl"
+       "name": "Hampton Inn by Hilton Long Island City New York",
+       "total": 1769,
+       "rating": 4.7,
+       "reviews": 552,
+       "url": "https://www.google.com/travel/hotels/entity/ChkIq6H-8MKB_IZXGg0vZy8xMW41NHg5NWRqEAE?q=Manhattan%2C+New+York+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGA0SBwjrDxAIGBQYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       }
      ]
     },
     {
      "month": "2027-09",
      "flight": {
-      "date": "2027-09-11",
-      "return": "2027-09-18",
+      "date": "2027-09-08",
+      "return": "2027-09-15",
       "price": 453,
       "sources": {
        "fli": 453
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-09-11%20through%202027-09-18",
-      "seen": "2026-12-16T03:43+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-09-08%20through%202027-09-15",
+      "seen": "2026-12-17T15:03+00:00"
      },
      "days": {
-      "2027-09-03": 468,
-      "2027-09-05": 477,
-      "2027-09-06": 537,
-      "2027-09-07": 455,
-      "2027-09-11": 453,
-      "2027-09-12": 453,
-      "2027-09-13": 453,
-      "2027-09-15": 453,
-      "2027-09-17": 453,
+      "2027-09-08": 453,
       "2027-09-19": 453,
-      "2027-09-21": 455,
-      "2027-09-23": 453,
-      "2027-09-24": 453,
-      "2027-09-25": 453,
-      "2027-09-26": 453,
-      "2027-09-27": 453,
-      "2027-09-28": 455,
-      "2027-09-29": 453,
-      "2027-09-30": 453
+      "2027-09-27": 453
      },
      "alt": {
       "4": {
-       "date": "2027-09-19",
-       "return": "2027-09-23",
-       "price": 452,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-09-19%20through%202027-09-23"
+       "date": "2027-09-10",
+       "return": "2027-09-14",
+       "price": 453,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-09-10%20through%202027-09-14"
       },
       "10": {
-       "date": "2027-09-08",
-       "return": "2027-09-18",
-       "price": 452,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-09-08%20through%202027-09-18"
-      }
-     },
-     "hotels": [
-      {
-       "name": "Hotel Richland LES",
-       "total": 2201,
-       "rating": 4.2,
-       "reviews": 1810,
-       "url": "https://www.booking.com/hotel/us/richland.html?checkin=2027-09-11&checkout=2027-09-18&group_adults=4",
-       "src": "trvl"
-      },
-      {
-       "name": "SpringHill Suites by Marriott New York Manhattan/Times Square South",
-       "total": 3200,
-       "rating": 4.2,
-       "reviews": 7280,
-       "url": "https://www.booking.com/hotel/us/springhill-suites-by-marriott-new-york-manhattan-times-square-36th-st.html?checkin=2027-09-11&checkout=2027-09-18&group_adults=4",
-       "src": "trvl"
-      },
-      {
-       "name": "Hyatt House New York/Chelsea",
-       "total": 3452,
-       "rating": 4.3,
-       "reviews": 1585,
-       "url": "https://www.booking.com/hotel/us/hyatt-house-new-york-chelsea.html?checkin=2027-09-11&checkout=2027-09-18&group_adults=4",
-       "src": "trvl"
-      }
-     ]
-    },
-    {
-     "month": "2027-10",
-     "flight": {
-      "date": "2027-10-01",
-      "return": "2027-10-08",
-      "price": 453,
-      "sources": {
-       "fli": 453
-      },
-      "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-10-01%20through%202027-10-08",
-      "seen": "2026-12-16T03:43+00:00"
-     },
-     "days": {
-      "2027-10-01": 453,
-      "2027-10-02": 453,
-      "2027-10-04": 455,
-      "2027-10-05": 455,
-      "2027-10-06": 453,
-      "2027-10-07": 453,
-      "2027-10-08": 455,
-      "2027-10-09": 453,
-      "2027-10-10": 453,
-      "2027-10-11": 453,
-      "2027-10-12": 455,
-      "2027-10-13": 453,
-      "2027-10-14": 453,
-      "2027-10-16": 453,
-      "2027-10-18": 453,
-      "2027-10-19": 455,
-      "2027-10-20": 453,
-      "2027-10-21": 453,
-      "2027-10-22": 453,
-      "2027-10-24": 453,
-      "2027-10-25": 453,
-      "2027-10-26": 455,
-      "2027-10-27": 453,
-      "2027-10-29": 453,
-      "2027-10-30": 453,
-      "2027-10-31": 453
-     },
-     "alt": {
-      "4": {
-       "date": "2027-10-03",
+       "date": "2027-09-27",
        "return": "2027-10-07",
-       "price": 452,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-10-03%20through%202027-10-07"
-      },
-      "10": {
-       "date": "2027-10-06",
-       "return": "2027-10-16",
-       "price": 452,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-10-06%20through%202027-10-16"
+       "price": 453,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-09-27%20through%202027-10-07"
       }
      },
      "hotels": [
@@ -4033,24 +3905,71 @@
        "total": 1796,
        "rating": 4.0,
        "reviews": 860,
-       "url": "https://www.google.com/travel/hotels/entity/ChcI4Yme387u9MoPGgsvZy8xdGRubTB0cBAB?q=Manhattan%2C+New+York+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAESBwjrDxAKGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChcI4Yme387u9MoPGgsvZy8xdGRubTB0cBAB?q=Manhattan%2C+New+York+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAgSBwjrDxAJGA8YBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Homewood Suites by Hilton Edgewater-NYC Area",
-       "total": 1867,
+       "total": 1864,
        "rating": 4.3,
        "reviews": 962,
-       "url": "https://www.google.com/travel/hotels/entity/ChcI0fSrmonPkuAfGgsvZy8xdGdmNDQ2cRAB?q=Manhattan%2C+New+York+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAESBwjrDxAKGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChcI0fSrmonPkuAfGgsvZy8xdGdmNDQ2cRAB?q=Manhattan%2C+New+York+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAgSBwjrDxAJGA8YBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
-       "name": "Astoria Inn LaGuardia Hotel",
-       "total": 2017,
-       "rating": 4.3,
-       "reviews": 351,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIweH_mtPlpdqcARoNL2cvMTFzXzVkdnZ6OBAB?q=Manhattan%2C+New+York+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAESBwjrDxAKGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Comfort Inn Edgewater on Hudson River",
+       "total": 1888,
+       "rating": 4.0,
+       "reviews": 685,
+       "url": "https://www.google.com/travel/hotels/entity/ChgI_YLy4qq9s5WCARoLL2cvMXY4bDBqejcQAQ?q=Manhattan%2C+New+York+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAgSBwjrDxAJGA8YBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
+      }
+     ]
+    },
+    {
+     "month": "2027-10",
+     "flight": {
+      "date": "2027-10-09",
+      "return": "2027-10-16",
+      "price": 453,
+      "sources": {
+       "fli": 453
+      },
+      "check": false,
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20JFK%20on%202027-10-09%20through%202027-10-16",
+      "seen": "2026-12-17T15:03+00:00"
+     },
+     "days": {
+      "2027-10-09": 453,
+      "2027-10-11": 453,
+      "2027-10-13": 453,
+      "2027-10-22": 453
+     },
+     "alt": {},
+     "hotels": [
+      {
+       "name": "Pod 51",
+       "total": 609,
+       "rating": 4.1,
+       "reviews": 4136,
+       "url": "https://www.google.com/travel/hotels/Manhattan%2C%20New%20York?q=Manhattan%2C+New+York+hotels&dates=2027-10-09,2027-10-16",
+       "src": "trvl"
+      },
+      {
+       "name": "Fairfield by Marriott Inn & Suites New York Manhattan/Chelsea",
+       "total": 812,
+       "rating": 4.0,
+       "reviews": 967,
+       "url": "https://www.google.com/travel/hotels/Manhattan%2C%20New%20York?q=Manhattan%2C+New+York+hotels&dates=2027-10-09,2027-10-16",
+       "src": "trvl"
+      },
+      {
+       "name": "Crowne Plaza HY36 Midtown Manhattan",
+       "total": 826,
+       "rating": 4.4,
+       "reviews": 1853,
+       "url": "https://www.google.com/travel/hotels/Manhattan%2C%20New%20York?q=Manhattan%2C+New+York+hotels&dates=2027-10-09,2027-10-16",
+       "src": "trvl"
       }
      ]
     },
@@ -4112,7 +4031,7 @@
      "price": 20,
      "orig": "18 EUR",
      "rating": 5.0,
-     "reviews": 3410,
+     "reviews": 3412,
      "url": null,
      "src": "piqod"
     },
@@ -4121,7 +4040,7 @@
      "price": 18,
      "orig": "17 EUR",
      "rating": 4.9,
-     "reviews": 4301,
+     "reviews": 4303,
      "url": null,
      "src": "piqod"
     },
@@ -4181,7 +4100,7 @@
     },
     {
      "name": "Entradas para entrar al York Dungeon",
-     "price": 24,
+     "price": 25,
      "orig": "23 EUR",
      "rating": 4.8,
      "reviews": 157,
@@ -4207,11 +4126,11 @@
      "src": "piqod"
     },
     {
-     "name": "Crucero panorámico con comentarios en vivo y bar a bordo.",
-     "price": 19,
-     "orig": "17 EUR",
-     "rating": 4.5,
-     "reviews": 54,
+     "name": "Tour en autobús fantasma por York",
+     "price": 23,
+     "orig": "22 EUR",
+     "rating": 4.3,
+     "reviews": 66,
      "url": null,
      "src": "piqod"
     }
@@ -4713,44 +4632,51 @@
     {
      "month": "2027-08",
      "flight": {
-      "date": "2027-08-14",
-      "return": "2027-08-21",
-      "price": 510,
+      "date": "2027-08-22",
+      "return": "2027-08-29",
+      "price": 515,
       "sources": {
-       "fli": 510
+       "fli": 515
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LAS%20on%202027-08-14%20through%202027-08-21",
-      "seen": "2026-12-16T18:55+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LAS%20on%202027-08-22%20through%202027-08-29",
+      "seen": "2026-12-17T15:03+00:00"
      },
      "days": {
-      "2027-08-14": 510
+      "2027-08-22": 515
      },
-     "alt": {},
+     "alt": {
+      "10": {
+       "date": "2027-08-06",
+       "return": "2027-08-16",
+       "price": 470,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LAS%20on%202027-08-06%20through%202027-08-16"
+      }
+     },
      "hotels": [
       {
        "name": "Ellis Island Casino & Hotel",
        "total": 751,
        "rating": 4.2,
-       "reviews": 14387,
-       "url": "https://www.google.com/travel/hotels/entity/ChYIusq1yrr576e4ARoJL20vMGJqMXl0EAE?q=Las+Vegas+Strip%2C+NV+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGA4SBwjrDxAIGBUYBzICEAAqCwoHOgNVU0QgARoA",
+       "reviews": 14388,
+       "url": "https://www.google.com/travel/hotels/entity/ChYIusq1yrr576e4ARoJL20vMGJqMXl0EAE?q=Las+Vegas+Strip%2C+NV+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGBYSBwjrDxAIGB0YBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Tuscany Suites & Casino",
        "total": 863,
        "rating": 4.3,
-       "reviews": 22243,
-       "url": "https://www.google.com/travel/hotels/entity/ChYI5L_q_t-1p9YfGgovbS8wNHpfenRkEAE?q=Las+Vegas+Strip%2C+NV+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGA4SBwjrDxAIGBUYBzICEAAqCwoHOgNVU0QgARoA",
+       "reviews": 22244,
+       "url": "https://www.google.com/travel/hotels/entity/ChYI5L_q_t-1p9YfGgovbS8wNHpfenRkEAE?q=Las+Vegas+Strip%2C+NV+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGBYSBwjrDxAIGB0YBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
-       "name": "Harrah's Las Vegas Hotel & Casino - A Caesars Rewards Destination",
-       "total": 868,
+       "name": "Harrah's Las Vegas - A Caesars Rewards Destination",
+       "total": 957,
        "rating": 4.0,
-       "reviews": 10279,
-       "url": "https://www.booking.com/hotel/us/harrah-s-las-vegas.html?checkin=2027-08-14&checkout=2027-08-21&group_adults=4",
-       "src": "trvl"
+       "reviews": 31481,
+       "url": "https://www.google.com/travel/hotels/entity/ChYIs5300Y2lmI7hARoJL20vMDYxeGtoEAE?q=Las+Vegas+Strip%2C+NV+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGBYSBwjrDxAIGB0YBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       }
      ],
      "car": {}
@@ -4883,17 +4809,17 @@
    "activities": [
     {
      "name": "Grupo pequeño: tour de medio día al Valle del Fuego desde Las Vegas",
-     "price": 101,
+     "price": 102,
      "orig": "94 EUR",
      "rating": 5.0,
-     "reviews": 4506,
+     "reviews": 4515,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Tour VIP para grupos pequeños por el Gran Cañón, la presa Hoover y las 7 Montañas Mágicas",
      "price": 174,
-     "orig": "161 EUR",
+     "orig": "162 EUR",
      "rating": 5.0,
      "reviews": 3362,
      "url": null,
@@ -4902,9 +4828,9 @@
     {
      "name": "Minitour galardonado de 3 horas para grupos pequeños por la presa Hoover desde Las Vegas",
      "price": 70,
-     "orig": "64 EUR",
+     "orig": "65 EUR",
      "rating": 4.9,
-     "reviews": 5674,
+     "reviews": 5675,
      "url": null,
      "src": "piqod"
     },
@@ -4913,7 +4839,7 @@
      "price": 96,
      "orig": "89 EUR",
      "rating": 4.9,
-     "reviews": 27409,
+     "reviews": 27421,
      "url": null,
      "src": "piqod"
     },
@@ -4922,7 +4848,7 @@
      "price": 96,
      "orig": "89 EUR",
      "rating": 4.9,
-     "reviews": 14105,
+     "reviews": 14112,
      "url": null,
      "src": "piqod"
     },
@@ -4931,16 +4857,16 @@
      "price": 96,
      "orig": "89 EUR",
      "rating": 4.9,
-     "reviews": 6373,
+     "reviews": 6374,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Tour galardonado por el Cañón Inferior y la Curva de la Herradura",
      "price": 164,
-     "orig": "151 EUR",
+     "orig": "152 EUR",
      "rating": 4.9,
-     "reviews": 8807,
+     "reviews": 8812,
      "url": null,
      "src": "piqod"
     },
@@ -4949,8 +4875,8 @@
      "price": 75,
      "orig": "75 USD",
      "rating": 4.8,
-     "reviews": 3185,
-     "url": "https://www.tickadoo.com/es/las-vegas/lower-antelope-canyon-navajo-tour-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=d21efe2f-151e-4c0e-b818-30f1933e012d",
+     "reviews": 3196,
+     "url": "https://www.tickadoo.com/es/las-vegas/lower-antelope-canyon-navajo-tour-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=ff02ba3e-3bbe-41ac-ab09-44bdb13d0621",
      "src": "tickadoo"
     },
     {
@@ -5728,34 +5654,33 @@
       "return": "2027-08-08",
       "price": 364,
       "sources": {
-       "fli": 364,
-       "viajante": 364
+       "trvl": 364
       },
       "check": false,
       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-08-01%20through%202027-08-08",
-      "seen": "2026-12-16T04:02+00:00"
+      "seen": "2026-12-17T15:52+00:00"
      },
      "days": {
       "2027-08-01": 364,
-      "2027-08-02": 367,
-      "2027-08-03": 367,
+      "2027-08-02": 493,
+      "2027-08-03": 449,
       "2027-08-04": 364,
-      "2027-08-05": 367,
+      "2027-08-05": 364,
       "2027-08-06": 364,
-      "2027-08-07": 378,
+      "2027-08-07": 385,
       "2027-08-08": 364,
       "2027-08-09": 364,
       "2027-08-10": 364,
       "2027-08-11": 364,
       "2027-08-12": 365,
-      "2027-08-13": 367,
-      "2027-08-14": 378,
-      "2027-08-15": 431,
-      "2027-08-16": 367,
+      "2027-08-13": 409,
+      "2027-08-14": 428,
+      "2027-08-15": 460,
+      "2027-08-16": 428,
       "2027-08-17": 364,
       "2027-08-18": 364,
       "2027-08-19": 364,
-      "2027-08-20": 367,
+      "2027-08-20": 385,
       "2027-08-21": 364,
       "2027-08-22": 364,
       "2027-08-23": 364,
@@ -5770,16 +5695,16 @@
      },
      "alt": {
       "4": {
-       "date": "2027-08-01",
-       "return": "2027-08-05",
+       "date": "2027-08-22",
+       "return": "2027-08-26",
        "price": 364,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-08-01%20through%202027-08-05"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-08-22%20through%202027-08-26"
       },
       "10": {
-       "date": "2027-08-01",
-       "return": "2027-08-11",
+       "date": "2027-08-31",
+       "return": "2027-09-10",
        "price": 364,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-08-01%20through%202027-08-11"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-08-31%20through%202027-09-10"
       }
      },
      "hotels": [
@@ -5787,24 +5712,24 @@
        "name": "Los Girasoles",
        "total": 334,
        "rating": 4.4,
-       "reviews": 857,
+       "reviews": 858,
        "url": "https://www.google.com/travel/hotels/entity/ChcIxtras5m47ewiGgsvZy8xdGY3dDVxMxAB?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAESBwjrDxAIGAgYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
-       "name": "Hotel Jardín Cancún",
-       "total": 382,
-       "rating": 4.3,
-       "reviews": 1070,
-       "url": "https://www.google.com/travel/hotels/entity/ChoI8Zm4gar43bPmARoNL2cvMTFjM2tjbWd3ahAB?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAESBwjrDxAIGAgYBzICEAAqCwoHOgNVU0QgARoA",
-       "src": "viajante"
-      },
-      {
        "name": "Moloch Hostel",
-       "total": 429,
+       "total": 428,
        "rating": 4.2,
        "reviews": 336,
        "url": "https://www.google.com/travel/hotels/entity/ChoIttXqipvb8uiuARoNL2cvMTFmM2IxdnJqORAB?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAESBwjrDxAIGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
+      },
+      {
+       "name": "Palette Hotel Batab",
+       "total": 454,
+       "rating": 4.0,
+       "reviews": 1118,
+       "url": "https://www.google.com/travel/hotels/entity/ChcIyPL2sM6v3bVwGgsvZy8xdGRmcDl5ZxAB?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAESBwjrDxAIGAgYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ],
@@ -5813,7 +5738,7 @@
        "price": 133,
        "name": "Renault Kwid (Economy)",
        "provider": "Enterprise",
-       "url": "https://mcp.octotrip.app/rental-cars/r/f50c7b6e-d6b8-40ea-badc-be70c9297b00-653U?c=2248&p=1935&d=1935&pt=2027-08-01T12%3A00%3A00&dt=2027-08-08T12%3A00%3A00&r=EN&a=30&h=95a6292148f3013f868f4033cf6bd10d&l=en&t=CUN",
+       "url": "https://mcp.octotrip.app/rental-cars/r/82d8f537-a601-432f-823c-7b30272ed7ed-62K5?c=2248&p=1935&d=1935&pt=2027-08-01T12%3A00%3A00&dt=2027-08-08T12%3A00%3A00&r=EN&a=30&h=95a6292148f3013f868f4033cf6bd10d&l=en&t=CUN",
        "seats": 5,
        "free_cancel": true
       },
@@ -5821,7 +5746,7 @@
        "price": 611,
        "name": "Mitsubishi Xpander Cross (Special)",
        "provider": "Localiza",
-       "url": "https://mcp.octotrip.app/rental-cars/r/f50c7b6e-d6b8-40ea-badc-be70c9297b00-R2QV?c=32662&p=1935&d=1935&pt=2027-08-01T12%3A00%3A00&dt=2027-08-08T12%3A00%3A00&r=EN&a=30&h=f88d370290df9a60c3a7459c61ee8acd&l=en&t=CUN",
+       "url": "https://mcp.octotrip.app/rental-cars/r/82d8f537-a601-432f-823c-7b30272ed7ed-HQ2S?c=32662&p=1935&d=1935&pt=2027-08-01T12%3A00%3A00&dt=2027-08-08T12%3A00%3A00&r=EN&a=30&h=f88d370290df9a60c3a7459c61ee8acd&l=en&t=CUN",
        "seats": 7,
        "free_cancel": true
       }
@@ -5830,95 +5755,65 @@
     {
      "month": "2027-09",
      "flight": {
-      "date": "2027-09-01",
-      "return": "2027-09-08",
+      "date": "2027-09-29",
+      "return": "2027-10-06",
       "price": 364,
       "sources": {
-       "fli": 364,
-       "viajante": 364
+       "fli": 364
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-09-01%20through%202027-09-08",
-      "seen": "2026-12-16T04:02+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-09-29%20through%202027-10-06",
+      "seen": "2026-12-17T15:52+00:00"
      },
      "days": {
-      "2027-09-01": 364,
-      "2027-09-02": 364,
-      "2027-09-03": 364,
-      "2027-09-04": 364,
-      "2027-09-05": 364,
-      "2027-09-06": 364,
-      "2027-09-07": 364,
-      "2027-09-08": 364,
-      "2027-09-09": 364,
-      "2027-09-10": 367,
-      "2027-09-11": 364,
-      "2027-09-12": 364,
-      "2027-09-13": 364,
-      "2027-09-14": 364,
-      "2027-09-15": 364,
-      "2027-09-16": 364,
-      "2027-09-17": 364,
-      "2027-09-18": 364,
-      "2027-09-19": 364,
-      "2027-09-20": 364,
-      "2027-09-21": 364,
-      "2027-09-22": 364,
-      "2027-09-23": 364,
-      "2027-09-24": 364,
-      "2027-09-25": 364,
-      "2027-09-26": 364,
-      "2027-09-27": 364,
-      "2027-09-28": 364,
-      "2027-09-29": 364,
-      "2027-09-30": 364
+      "2027-09-29": 364
      },
      "alt": {
       "4": {
-       "date": "2027-09-01",
-       "return": "2027-09-05",
+       "date": "2027-09-09",
+       "return": "2027-09-13",
        "price": 364,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-09-01%20through%202027-09-05"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-09-09%20through%202027-09-13"
       },
       "10": {
-       "date": "2027-09-01",
-       "return": "2027-09-11",
-       "price": 364,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-09-01%20through%202027-09-11"
+       "date": "2027-09-10",
+       "return": "2027-09-20",
+       "price": 368,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-09-10%20through%202027-09-20"
       }
      },
      "hotels": [
       {
-       "name": "Casa de Ana",
-       "total": 312,
-       "rating": 4.3,
-       "reviews": 169,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIq-ez1pOqrrD1ARoNL2cvMTFkZmdzeHFubBAB?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAESBwjrDxAJGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Los Girasoles",
+       "total": 334,
+       "rating": 4.4,
+       "reviews": 858,
+       "url": "https://www.google.com/travel/hotels/entity/ChcIxtras5m47ewiGgsvZy8xdGY3dDVxMxAB?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGB0SBwjrDxAKGAYYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
-       "name": "Pachamaya Holistic Wellness Boutique Hotel & Spa - Adults Only",
-       "total": 353,
-       "rating": 4.2,
-       "reviews": 736,
-       "url": "https://www.booking.com/hotel/mx/pachamaya.html?checkin=2027-09-01&checkout=2027-09-08&group_adults=4",
-       "src": "trvl"
+       "name": "Casa de Ana",
+       "total": 337,
+       "rating": 4.3,
+       "reviews": 169,
+       "url": "https://www.google.com/travel/hotels/entity/ChoIq-ez1pOqrrD1ARoNL2cvMTFkZmdzeHFubBAB?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGB0SBwjrDxAKGAYYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       },
       {
-       "name": "Hotel Jardín Cancún",
-       "total": 382,
-       "rating": 4.3,
-       "reviews": 1070,
-       "url": "https://www.google.com/travel/hotels/entity/ChoI8Zm4gar43bPmARoNL2cvMTFjM2tjbWd3ahAB?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAESBwjrDxAJGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Moloch Hostel",
+       "total": 428,
+       "rating": 4.2,
+       "reviews": 336,
+       "url": "https://www.google.com/travel/hotels/entity/ChoIttXqipvb8uiuARoNL2cvMTFmM2IxdnJqORAB?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGB0SBwjrDxAKGAYYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ],
      "car": {
       "small": {
-       "price": 124,
+       "price": 109,
        "name": "Chevrolet Spark (Mini)",
        "provider": "Alamo",
-       "url": "https://mcp.octotrip.app/rental-cars/r/f34dc299-d6e0-4051-b2ac-65285d2b04a1-MWR9?c=33178&p=1935&d=1935&pt=2027-09-01T12%3A00%3A00&dt=2027-09-08T12%3A00%3A00&r=EN&a=30&h=a86fdf318aba060ddcf401f3a7f0dd17&l=en&t=CUN",
+       "url": "https://mcp.octotrip.app/rental-cars/r/9658893d-433c-4578-b562-4585ad987fbc-FQJM?c=33178&p=1935&d=1935&pt=2027-09-29T12%3A00%3A00&dt=2027-10-06T12%3A00%3A00&r=EN&a=30&h=358b9a4da880584f2b70d280354173a5&l=en&t=CUN",
        "seats": 5,
        "free_cancel": true
       },
@@ -5926,7 +5821,7 @@
        "price": 228,
        "name": "Mitsubishi Xpander Cross (Special)",
        "provider": "Localiza",
-       "url": "https://mcp.octotrip.app/rental-cars/r/f34dc299-d6e0-4051-b2ac-65285d2b04a1-G42X?c=32662&p=1935&d=1935&pt=2027-09-01T12%3A00%3A00&dt=2027-09-08T12%3A00%3A00&r=EN&a=30&h=f88d370290df9a60c3a7459c61ee8acd&l=en&t=CUN",
+       "url": "https://mcp.octotrip.app/rental-cars/r/9658893d-433c-4578-b562-4585ad987fbc-EVBD?c=32662&p=1935&d=1935&pt=2027-09-29T12%3A00%3A00&dt=2027-10-06T12%3A00%3A00&r=EN&a=30&h=f88d370290df9a60c3a7459c61ee8acd&l=en&t=CUN",
        "seats": 7,
        "free_cancel": true
       }
@@ -6041,70 +5936,67 @@
     {
      "month": "2027-11",
      "flight": {
-      "date": "2027-11-01",
-      "return": "2027-11-08",
+      "date": "2027-11-03",
+      "return": "2027-11-10",
       "price": 364,
       "sources": {
-       "fli": 364,
-       "viajante": 364
+       "fli": 364
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-11-01%20through%202027-11-08",
-      "seen": "2026-12-16T04:02+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-11-03%20through%202027-11-10",
+      "seen": "2026-12-17T15:52+00:00"
      },
      "days": {
-      "2027-11-01": 364,
-      "2027-11-02": 364,
       "2027-11-03": 364
      },
      "alt": {
       "4": {
-       "date": "2027-11-01",
-       "return": "2027-11-05",
+       "date": "2027-11-05",
+       "return": "2027-11-09",
        "price": 364,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-11-01%20through%202027-11-05"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CUN%20on%202027-11-05%20through%202027-11-09"
       }
      },
      "hotels": [
       {
-       "name": "Mayan Monkey Cancún",
-       "total": 266,
-       "rating": 4.6,
-       "reviews": 9107,
-       "url": "https://www.google.com/travel/hotels/Canc%C3%BAn%2C%20Quintana%20Roo?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&dates=2027-11-01,2027-11-08",
-       "src": "trvl"
+       "name": "Los Girasoles",
+       "total": 334,
+       "rating": 4.4,
+       "reviews": 858,
+       "url": "https://www.google.com/travel/hotels/entity/ChcIxtras5m47ewiGgsvZy8xdGY3dDVxMxAB?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxALGAMSBwjrDxALGAoYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       },
       {
-       "name": "Mex Hoteles Cancún Centro",
-       "total": 280,
-       "rating": 4.1,
-       "reviews": 1759,
-       "url": "https://www.google.com/travel/hotels/Canc%C3%BAn%2C%20Quintana%20Roo?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&dates=2027-11-01,2027-11-08",
-       "src": "trvl"
+       "name": "Casa de Ana",
+       "total": 337,
+       "rating": 4.3,
+       "reviews": 169,
+       "url": "https://www.google.com/travel/hotels/entity/ChoIq-ez1pOqrrD1ARoNL2cvMTFkZmdzeHFubBAB?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxALGAMSBwjrDxALGAoYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       },
       {
-       "name": "Aquamarina Beach Hotel Cancun",
-       "total": 322,
-       "rating": 4.1,
-       "reviews": 6079,
-       "url": "https://www.google.com/travel/hotels/Canc%C3%BAn%2C%20Quintana%20Roo?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&dates=2027-11-01,2027-11-08",
-       "src": "trvl"
+       "name": "Hotel Jardín Cancún",
+       "total": 381,
+       "rating": 4.3,
+       "reviews": 1065,
+       "url": "https://www.google.com/travel/hotels/entity/ChoI8Zm4gar43bPmARoNL2cvMTFjM2tjbWd3ahAB?q=Canc%C3%BAn%2C+Quintana+Roo+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxALGAMSBwjrDxALGAoYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       }
      ],
      "car": {
       "small": {
-       "price": 108,
+       "price": 109,
        "name": "Chevrolet Spark (Mini)",
        "provider": "Alamo",
-       "url": "https://mcp.octotrip.app/rental-cars/r/09fcf34c-b14a-4417-8bfa-082b6b07cdcd-PLXK?c=33178&p=1935&d=1935&pt=2027-11-01T12%3A00%3A00&dt=2027-11-08T12%3A00%3A00&r=EN&a=30&h=358b9a4da880584f2b70d280354173a5&l=en&t=CUN",
+       "url": "https://mcp.octotrip.app/rental-cars/r/263fa606-0057-4ee2-a6f1-2d694e38bc22-4E45?c=33178&p=1935&d=1935&pt=2027-11-03T12%3A00%3A00&dt=2027-11-10T12%3A00%3A00&r=EN&a=30&h=358b9a4da880584f2b70d280354173a5&l=en&t=CUN",
        "seats": 5,
        "free_cancel": true
       },
       "van": {
-       "price": 278,
+       "price": 228,
        "name": "Mitsubishi Xpander Cross (Special)",
        "provider": "Localiza",
-       "url": "https://mcp.octotrip.app/rental-cars/r/09fcf34c-b14a-4417-8bfa-082b6b07cdcd-KNGE?c=32662&p=1935&d=1935&pt=2027-11-01T12%3A00%3A00&dt=2027-11-08T12%3A00%3A00&r=EN&a=30&h=f88d370290df9a60c3a7459c61ee8acd&l=en&t=CUN",
+       "url": "https://mcp.octotrip.app/rental-cars/r/263fa606-0057-4ee2-a6f1-2d694e38bc22-694W?c=32662&p=1935&d=1935&pt=2027-11-03T12%3A00%3A00&dt=2027-11-10T12%3A00%3A00&r=EN&a=30&h=f88d370290df9a60c3a7459c61ee8acd&l=en&t=CUN",
        "seats": 7,
        "free_cancel": true
       }
@@ -6117,14 +6009,14 @@
      "price": 40,
      "orig": "37 EUR",
      "rating": 4.9,
-     "reviews": 3176,
+     "reviews": 3177,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Cancún Jungle Tour: monta tu propia lancha rápida y practica snorkel sobre el arrecife de coral",
      "price": 71,
-     "orig": "65 EUR",
+     "orig": "66 EUR",
      "rating": 4.9,
      "reviews": 3675,
      "url": null,
@@ -6135,7 +6027,7 @@
      "price": 123,
      "orig": "114 EUR",
      "rating": 4.9,
-     "reviews": 2040,
+     "reviews": 2045,
      "url": null,
      "src": "piqod"
     },
@@ -6153,23 +6045,23 @@
      "price": 40,
      "orig": "37 EUR",
      "rating": 4.7,
-     "reviews": 6942,
+     "reviews": 6958,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Alquiler de yate privado de lujo de 55 pies en Cancún",
-     "price": 316,
+     "price": 315,
      "orig": "292 EUR",
      "rating": 5.0,
-     "reviews": 942,
+     "reviews": 943,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Alquiler de yate privado premium de 46 pies en Cancún",
      "price": 222,
-     "orig": "206 EUR",
+     "orig": "205 EUR",
      "rating": 5.0,
      "reviews": 861,
      "url": null,
@@ -6177,8 +6069,8 @@
     },
     {
      "name": "4 cenotes privados, tirolesa, canoas y pueblo maya con delicioso almuerzo",
-     "price": 281,
-     "orig": "260 EUR",
+     "price": 282,
+     "orig": "261 EUR",
      "rating": 5.0,
      "reviews": 849,
      "url": null,
@@ -6204,7 +6096,7 @@
     },
     {
      "name": "Chichén Itzá: Visita Guiada + Transporte",
-     "price": 58,
+     "price": 59,
      "orig": "54 EUR",
      "rating": 4.3,
      "reviews": 246,
@@ -6752,21 +6644,23 @@
       "return": "2027-08-10",
       "price": 345,
       "sources": {
-       "fli": 345
+       "trvl": 345
       },
       "check": false,
       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MEX%20on%202027-08-03%20through%202027-08-10",
-      "seen": "2026-12-16T04:04+00:00"
+      "seen": "2026-12-17T15:58+00:00"
      },
      "days": {
       "2027-08-01": 361,
       "2027-08-02": 361,
       "2027-08-03": 345,
+      "2027-08-04": 345,
       "2027-08-05": 345,
       "2027-08-06": 345,
       "2027-08-07": 345,
       "2027-08-08": 345,
       "2027-08-09": 345,
+      "2027-08-10": 345,
       "2027-08-11": 345,
       "2027-08-12": 345,
       "2027-08-13": 345,
@@ -6775,6 +6669,7 @@
       "2027-08-16": 345,
       "2027-08-17": 345,
       "2027-08-18": 345,
+      "2027-08-19": 345,
       "2027-08-20": 345,
       "2027-08-21": 345,
       "2027-08-22": 345,
@@ -6785,20 +6680,21 @@
       "2027-08-27": 345,
       "2027-08-28": 345,
       "2027-08-29": 345,
-      "2027-08-30": 345
+      "2027-08-30": 345,
+      "2027-08-31": 345
      },
      "alt": {
       "4": {
-       "date": "2027-08-03",
-       "return": "2027-08-07",
+       "date": "2027-08-11",
+       "return": "2027-08-15",
        "price": 345,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MEX%20on%202027-08-03%20through%202027-08-07"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MEX%20on%202027-08-11%20through%202027-08-15"
       },
       "10": {
-       "date": "2027-08-04",
-       "return": "2027-08-14",
+       "date": "2027-08-20",
+       "return": "2027-08-30",
        "price": 345,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MEX%20on%202027-08-04%20through%202027-08-14"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MEX%20on%202027-08-20%20through%202027-08-30"
       }
      },
      "hotels": [
@@ -6814,13 +6710,13 @@
        "name": "Hostal CASA MX alameda",
        "total": 306,
        "rating": 4.2,
-       "reviews": 1321,
+       "reviews": 1322,
        "url": "https://www.google.com/travel/hotels/entity/ChkIj8z09dP6h41yGg0vZy8xMWZqNWxmNnE1EAE?q=Ciudad+de+M%C3%A9xico+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAMSBwjrDxAIGAoYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Hostal CASA MX Bellas Artes",
-       "total": 314,
+       "total": 313,
        "rating": 4.2,
        "reviews": 181,
        "url": "https://www.google.com/travel/hotels/entity/ChoI_ZbKg9-M6JOcARoNL2cvMTF4ZjMwcDY5OBAB?q=Ciudad+de+M%C3%A9xico+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAMSBwjrDxAIGAoYBzICEAAqCwoHOgNVU0QgARoA",
@@ -6831,51 +6727,58 @@
     {
      "month": "2027-09",
      "flight": {
-      "date": "2027-09-19",
-      "return": "2027-09-26",
+      "date": "2027-09-03",
+      "return": "2027-09-10",
       "price": 345,
       "sources": {
        "fli": 345
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MEX%20on%202027-09-19%20through%202027-09-26",
-      "seen": "2026-12-16T19:20+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MEX%20on%202027-09-03%20through%202027-09-10",
+      "seen": "2026-12-17T15:58+00:00"
      },
      "days": {
-      "2027-09-19": 345
+      "2027-09-03": 345,
+      "2027-09-28": 345
      },
      "alt": {
       "4": {
-       "date": "2027-09-15",
-       "return": "2027-09-19",
+       "date": "2027-09-02",
+       "return": "2027-09-06",
        "price": 345,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MEX%20on%202027-09-15%20through%202027-09-19"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MEX%20on%202027-09-02%20through%202027-09-06"
+      },
+      "10": {
+       "date": "2027-09-02",
+       "return": "2027-09-12",
+       "price": 345,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20MEX%20on%202027-09-02%20through%202027-09-12"
       }
      },
      "hotels": [
       {
-       "name": "Hostel Mundo Joven Catedral",
-       "total": 133,
+       "name": "HOM Centro histórico",
+       "total": 284,
        "rating": 4.2,
-       "reviews": 3128,
-       "url": "https://www.google.com/travel/hotels/Ciudad%20de%20M%C3%A9xico?q=Ciudad+de+M%C3%A9xico+hotels&dates=2027-09-19,2027-09-26",
-       "src": "trvl"
+       "reviews": 240,
+       "url": "https://www.google.com/travel/hotels/entity/ChkItZnH-Yue8acjGg0vZy8xMWgwYjJ2bF81EAE?q=Ciudad+de+M%C3%A9xico+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAMSBwjrDxAJGAoYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       },
       {
-       "name": "Hostal CASA MX centro",
-       "total": 147,
-       "rating": 4.3,
-       "reviews": 804,
-       "url": "https://www.google.com/travel/hotels/Ciudad%20de%20M%C3%A9xico?q=Ciudad+de+M%C3%A9xico+hotels&dates=2027-09-19,2027-09-26",
-       "src": "trvl"
+       "name": "Hostal CASA MX alameda",
+       "total": 306,
+       "rating": 4.2,
+       "reviews": 1322,
+       "url": "https://www.google.com/travel/hotels/entity/ChkIj8z09dP6h41yGg0vZy8xMWZqNWxmNnE1EAE?q=Ciudad+de+M%C3%A9xico+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAMSBwjrDxAJGAoYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       },
       {
-       "name": "Mexico City Hostel",
-       "total": 161,
-       "rating": 4.3,
-       "reviews": 1439,
-       "url": "https://www.google.com/travel/hotels/Ciudad%20de%20M%C3%A9xico?q=Ciudad+de+M%C3%A9xico+hotels&dates=2027-09-19,2027-09-26",
-       "src": "trvl"
+       "name": "Hostal CASA MX Bellas Artes",
+       "total": 313,
+       "rating": 4.2,
+       "reviews": 181,
+       "url": "https://www.google.com/travel/hotels/entity/ChoI_ZbKg9-M6JOcARoNL2cvMTF4ZjMwcDY5OBAB?q=Ciudad+de+M%C3%A9xico+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAMSBwjrDxAJGAoYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       }
      ]
     },
@@ -7020,7 +6923,7 @@
    "activities": [
     {
      "name": "Tour privado a Teotihuacán desde la Ciudad de México",
-     "price": 143,
+     "price": 144,
      "orig": "133 EUR",
      "rating": 5.0,
      "reviews": 2195,
@@ -7029,25 +6932,25 @@
     },
     {
      "name": "Pirámides de Teotihuacán mañana o tarde sin trampas para turistas",
-     "price": 60,
+     "price": 61,
      "orig": "56 EUR",
      "rating": 4.9,
-     "reviews": 11225,
+     "reviews": 11238,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Xochimilco FiestaTentación Boat +18 con Open Bar e Tacos",
-     "price": 60,
+     "price": 61,
      "orig": "56 EUR",
      "rating": 4.9,
-     "reviews": 2446,
+     "reviews": 2448,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Vuelo en Globo Aerostático + Recojo CDMX + Desayuno Cueva + Teotihuacán",
-     "price": 133,
+     "price": 132,
      "orig": "123 EUR",
      "rating": 4.9,
      "reviews": 2760,
@@ -7065,17 +6968,17 @@
     },
     {
      "name": "Vuelo en globo aerostático + recogida en Ciudad de México + desayuno en cueva + pirámides",
-     "price": 138,
+     "price": 137,
      "orig": "127 EUR",
      "rating": 4.9,
-     "reviews": 8064,
+     "reviews": 8069,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Vuelo en globo aerostático + Desayuno en cueva natural + Recogida + Pirámides",
      "price": 145,
-     "orig": "135 EUR",
+     "orig": "134 EUR",
      "rating": 4.9,
      "reviews": 3098,
      "url": null,
@@ -7086,7 +6989,7 @@
      "price": 148,
      "orig": "137 EUR",
      "rating": 4.9,
-     "reviews": 8533,
+     "reviews": 8534,
      "url": null,
      "src": "piqod"
     },
@@ -7095,7 +6998,7 @@
      "price": 47,
      "orig": "43 EUR",
      "rating": 4.8,
-     "reviews": 12666,
+     "reviews": 12668,
      "url": null,
      "src": "piqod"
     },
@@ -7104,7 +7007,7 @@
      "price": 81,
      "orig": "75 EUR",
      "rating": 5.0,
-     "reviews": 1648,
+     "reviews": 1650,
      "url": null,
      "src": "piqod"
     },
@@ -7510,72 +7413,43 @@
     {
      "month": "2027-06",
      "flight": {
-      "date": "2027-06-09",
-      "return": "2027-06-16",
-      "price": 313,
+      "date": "2027-06-06",
+      "return": "2027-06-13",
+      "price": 320,
       "sources": {
-       "trvl": 313
+       "fli": 320
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CTG%20on%202027-06-09%20through%202027-06-16",
-      "seen": "2026-12-16T19:45+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CTG%20on%202027-06-06%20through%202027-06-13",
+      "seen": "2026-12-17T16:00+00:00"
      },
      "days": {
-      "2027-06-01": 320,
-      "2027-06-02": 320,
-      "2027-06-03": 320,
-      "2027-06-04": 320,
-      "2027-06-05": 320,
-      "2027-06-06": 320,
-      "2027-06-07": 320,
-      "2027-06-08": 320,
-      "2027-06-09": 313,
-      "2027-06-10": 313,
-      "2027-06-11": 320,
-      "2027-06-12": 320,
-      "2027-06-13": 331,
-      "2027-06-14": 331,
-      "2027-06-15": 331,
-      "2027-06-16": 331,
-      "2027-06-17": 331,
-      "2027-06-18": 331,
-      "2027-06-19": 320,
-      "2027-06-20": 320,
-      "2027-06-21": 313,
-      "2027-06-22": 313,
-      "2027-06-23": 313,
-      "2027-06-24": 324,
-      "2027-06-25": 324,
-      "2027-06-26": 324,
-      "2027-06-27": 324,
-      "2027-06-28": 324,
-      "2027-06-29": 324,
-      "2027-06-30": 324
+      "2027-06-06": 320
      },
      "alt": {},
      "hotels": [
       {
        "name": "Hostal Casa Torres",
-       "total": 299,
+       "total": 304,
        "rating": 4.4,
        "reviews": 142,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIq-r55q-EpfnsARoNL2cvMTF0eGRyeHQ5dxAB?q=Cartagena%2C+Colombia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAkSBwjrDxAGGBAYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChoIq-r55q-EpfnsARoNL2cvMTF0eGRyeHQ5dxAB?q=Cartagena%2C+Colombia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAYSBwjrDxAGGA0YBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Titas Airport Hotel",
-       "total": 319,
+       "total": 324,
        "rating": 4.0,
        "reviews": 330,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIg4eh6JyiytiIARoML2cvMXlnOTNrOGxsEAE?q=Cartagena%2C+Colombia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAkSBwjrDxAGGBAYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChkIg4eh6JyiytiIARoML2cvMXlnOTNrOGxsEAE?q=Cartagena%2C+Colombia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAYSBwjrDxAGGA0YBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Pachamama Hostel",
-       "total": 335,
+       "total": 340,
        "rating": 4.2,
        "reviews": 304,
-       "url": "https://www.google.com/travel/hotels/entity/ChoI4dKuwLiD0ouVARoNL2cvMTFiOHY5aF84cBAB?q=Cartagena%2C+Colombia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAkSBwjrDxAGGBAYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChoI4dKuwLiD0ouVARoNL2cvMTFiOHY5aF84cBAB?q=Cartagena%2C+Colombia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAYSBwjrDxAGGA0YBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -7777,50 +7651,43 @@
     {
      "month": "2027-10",
      "flight": {
-      "date": "2027-10-01",
-      "return": "2027-10-08",
-      "price": 332,
+      "date": "2027-10-05",
+      "return": "2027-10-12",
+      "price": 335,
       "sources": {
-       "fli": 332
+       "fli": 335
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CTG%20on%202027-10-01%20through%202027-10-08",
-      "seen": "2026-12-16T19:45+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CTG%20on%202027-10-05%20through%202027-10-12",
+      "seen": "2026-12-17T16:00+00:00"
      },
      "days": {
-      "2027-10-01": 332
+      "2027-10-05": 335
      },
-     "alt": {
-      "10": {
-       "date": "2027-10-15",
-       "return": "2027-10-25",
-       "price": 332,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CTG%20on%202027-10-15%20through%202027-10-25"
-      }
-     },
+     "alt": {},
      "hotels": [
       {
        "name": "Hostal Casa Torres",
-       "total": 299,
+       "total": 303,
        "rating": 4.4,
        "reviews": 142,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIq-r55q-EpfnsARoNL2cvMTF0eGRyeHQ5dxAB?q=Cartagena%2C+Colombia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAESBwjrDxAKGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChoIq-r55q-EpfnsARoNL2cvMTF0eGRyeHQ5dxAB?q=Cartagena%2C+Colombia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAUSBwjrDxAKGAwYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Pachamama Hostel",
-       "total": 402,
+       "total": 407,
        "rating": 4.2,
        "reviews": 304,
-       "url": "https://www.google.com/travel/hotels/entity/ChoI4dKuwLiD0ouVARoNL2cvMTFiOHY5aF84cBAB?q=Cartagena%2C+Colombia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAESBwjrDxAKGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChoI4dKuwLiD0ouVARoNL2cvMTFiOHY5aF84cBAB?q=Cartagena%2C+Colombia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAUSBwjrDxAKGAwYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Casa Mamá Waldy - Bar & Hostel",
-       "total": 412,
+       "total": 417,
        "rating": 4.0,
        "reviews": 503,
-       "url": "https://www.google.com/travel/hotels/entity/ChgI77an3KvfyuATGgwvZy8xcHhxNWxqazAQAQ?q=Cartagena%2C+Colombia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAESBwjrDxAKGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChgI77an3KvfyuATGgwvZy8xcHhxNWxqazAQAQ?q=Cartagena%2C+Colombia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAUSBwjrDxAKGAwYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -7873,10 +7740,10 @@
    "activities": [
     {
      "name": "Tour De Palenque, Camino a la Emancipación.",
-     "price": 102,
+     "price": 103,
      "orig": "95 EUR",
      "rating": 4.9,
-     "reviews": 2414,
+     "reviews": 2417,
      "url": null,
      "src": "piqod"
     },
@@ -7885,16 +7752,25 @@
      "price": 57,
      "orig": "53 EUR",
      "rating": 4.9,
-     "reviews": 1723,
+     "reviews": 1725,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Cartagena 5 Island Hop Tour: almuerzo, snorkel, club de playa y más",
      "price": 72,
-     "orig": "66 EUR",
+     "orig": "67 EUR",
      "rating": 4.7,
-     "reviews": 6709,
+     "reviews": 6719,
+     "url": null,
+     "src": "piqod"
+    },
+    {
+     "name": "Cartagena Street Food Tour: 10 degustaciones locales en la ciudad amurallada",
+     "price": 53,
+     "orig": "49 EUR",
+     "rating": 4.9,
+     "reviews": 1667,
      "url": null,
      "src": "piqod"
     },
@@ -7904,15 +7780,6 @@
      "orig": "73 EUR",
      "rating": 4.8,
      "reviews": 1806,
-     "url": null,
-     "src": "piqod"
-    },
-    {
-     "name": "Cartagena Street Food Tour: 10 degustaciones locales en la ciudad amurallada",
-     "price": 53,
-     "orig": "49 EUR",
-     "rating": 4.9,
-     "reviews": 1662,
      "url": null,
      "src": "piqod"
     },
@@ -7928,7 +7795,7 @@
     {
      "name": "Paseo en Barco VIP por Cartagena: Islas del Rosario y Snorkel",
      "price": 92,
-     "orig": "85 EUR",
+     "orig": "86 EUR",
      "rating": 4.9,
      "reviews": 953,
      "url": null,
@@ -7937,9 +7804,9 @@
     {
      "name": "Grupo Cartagena Antigua & Barrio Getsemani con sistema de sonido.",
      "price": 10,
-     "orig": "9 EUR",
+     "orig": "10 EUR",
      "rating": 4.9,
-     "reviews": 925,
+     "reviews": 927,
      "url": null,
      "src": "piqod"
     },
@@ -7954,7 +7821,7 @@
     },
     {
      "name": "Clase de cocina en Cartagena con chef local (experiencia en grupos pequeños)",
-     "price": 60,
+     "price": 61,
      "orig": "56 EUR",
      "rating": 5.0,
      "reviews": 591,
@@ -8099,35 +7966,54 @@
     {
      "month": "2027-02",
      "flight": {
-      "date": "2027-02-19",
-      "return": "2027-02-26",
-      "price": 263,
+      "date": "2027-02-01",
+      "return": "2027-02-08",
+      "price": 261,
       "sources": {
-       "fli": 263,
-       "viajante": 263
+       "trvl": 261
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-02-19%20through%202027-02-26",
-      "seen": "2026-12-16T19:47+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-02-01%20through%202027-02-08",
+      "seen": "2026-12-17T16:08+00:00"
      },
      "days": {
-      "2027-02-19": 263
+      "2027-02-01": 261,
+      "2027-02-02": 261,
+      "2027-02-03": 261,
+      "2027-02-04": 261,
+      "2027-02-05": 261,
+      "2027-02-06": 261,
+      "2027-02-07": 261,
+      "2027-02-08": 261,
+      "2027-02-09": 261,
+      "2027-02-10": 261,
+      "2027-02-11": 261,
+      "2027-02-12": 263,
+      "2027-02-13": 263,
+      "2027-02-14": 261,
+      "2027-02-15": 261,
+      "2027-02-16": 261,
+      "2027-02-17": 261,
+      "2027-02-18": 261,
+      "2027-02-19": 263,
+      "2027-02-20": 263,
+      "2027-02-21": 261,
+      "2027-02-22": 261,
+      "2027-02-23": 261,
+      "2027-02-24": 261,
+      "2027-02-25": 261,
+      "2027-02-26": 261,
+      "2027-02-27": 261,
+      "2027-02-28": 261
      },
-     "alt": {
-      "4": {
-       "date": "2027-02-08",
-       "return": "2027-02-12",
-       "price": 261,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-02-08%20through%202027-02-12"
-      }
-     },
+     "alt": {},
      "hotels": [
       {
-       "name": "EDEN´S GARDEN HOSTAL",
-       "total": 293,
-       "rating": 4.6,
-       "reviews": 113,
-       "url": "https://www.google.com/travel/hotels/entity/ChoI95brtY7AiJTuARoNL2cvMTFoemh5d2o5bBAB?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxACGBMSBwjrDxACGBoYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Residencial Hotel Palazzo",
+       "total": 279,
+       "rating": 4.0,
+       "reviews": 668,
+       "url": "https://www.google.com/travel/hotels/entity/ChkI3tv2mbaYiP5_Gg0vZy8xMWgweWpoN3hoEAE?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxACGAESBwjrDxACGAgYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
@@ -8135,15 +8021,15 @@
        "total": 308,
        "rating": 4.2,
        "reviews": 453,
-       "url": "https://www.google.com/travel/hotels/entity/ChgI07qV-rjM1I-NARoLL2cvMXZ2eXo0MW0QAQ?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxACGBMSBwjrDxACGBoYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChgI07qV-rjM1I-NARoLL2cvMXZ2eXo0MW0QAQ?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxACGAESBwjrDxACGAgYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
-       "name": "Canova Hospedaje",
-       "total": 344,
-       "rating": 4.2,
-       "reviews": 397,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIzprGydfH9bJ8Gg0vZy8xMWw3c3FzZzB6EAE?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxACGBMSBwjrDxACGBoYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Hostal Casa Areka Panama",
+       "total": 364,
+       "rating": 4.3,
+       "reviews": 439,
+       "url": "https://www.google.com/travel/hotels/entity/ChgIqqmP6ITWg9uUARoLL2cvMXRqMmp6M2oQAQ?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxACGAESBwjrDxACGAgYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -8316,55 +8202,31 @@
     {
      "month": "2027-05",
      "flight": {
-      "date": "2027-05-03",
-      "return": "2027-05-10",
+      "date": "2027-05-09",
+      "return": "2027-05-16",
       "price": 261,
       "sources": {
-       "trvl": 261
+       "fli": 261
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-05-03%20through%202027-05-10",
-      "seen": "2026-12-16T04:05+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-05-09%20through%202027-05-16",
+      "seen": "2026-12-17T16:08+00:00"
      },
      "days": {
-      "2027-05-01": 263,
-      "2027-05-02": 263,
-      "2027-05-03": 261,
-      "2027-05-04": 261,
-      "2027-05-05": 261,
-      "2027-05-06": 261,
-      "2027-05-07": 261,
-      "2027-05-08": 261,
-      "2027-05-09": 261,
-      "2027-05-10": 261,
-      "2027-05-11": 261,
-      "2027-05-12": 261,
-      "2027-05-13": 261,
-      "2027-05-14": 261,
-      "2027-05-15": 263,
-      "2027-05-16": 261,
-      "2027-05-17": 261,
-      "2027-05-18": 261,
-      "2027-05-19": 261,
-      "2027-05-20": 261,
-      "2027-05-21": 261,
-      "2027-05-22": 261,
-      "2027-05-23": 261,
-      "2027-05-24": 261,
-      "2027-05-25": 261,
-      "2027-05-26": 261,
-      "2027-05-27": 261,
-      "2027-05-28": 261,
-      "2027-05-29": 261,
-      "2027-05-30": 261,
-      "2027-05-31": 261
+      "2027-05-09": 261
      },
      "alt": {
       "4": {
-       "date": "2027-05-03",
-       "return": "2027-05-07",
+       "date": "2027-05-16",
+       "return": "2027-05-20",
        "price": 261,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-05-03%20through%202027-05-07"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-05-16%20through%202027-05-20"
+      },
+      "10": {
+       "date": "2027-05-24",
+       "return": "2027-06-03",
+       "price": 261,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-05-24%20through%202027-06-03"
       }
      },
      "hotels": [
@@ -8373,7 +8235,7 @@
        "total": 279,
        "rating": 4.0,
        "reviews": 668,
-       "url": "https://www.google.com/travel/hotels/entity/ChkI3tv2mbaYiP5_Gg0vZy8xMWgweWpoN3hoEAE?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAFGAMSBwjrDxAFGAoYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChkI3tv2mbaYiP5_Gg0vZy8xMWgweWpoN3hoEAE?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAFGAkSBwjrDxAFGBAYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
@@ -8381,7 +8243,7 @@
        "total": 293,
        "rating": 4.6,
        "reviews": 113,
-       "url": "https://www.google.com/travel/hotels/entity/ChoI95brtY7AiJTuARoNL2cvMTFoemh5d2o5bBAB?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAFGAMSBwjrDxAFGAoYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChoI95brtY7AiJTuARoNL2cvMTFoemh5d2o5bBAB?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAFGAkSBwjrDxAFGBAYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
@@ -8389,7 +8251,7 @@
        "total": 308,
        "rating": 4.2,
        "reviews": 453,
-       "url": "https://www.google.com/travel/hotels/entity/ChgI07qV-rjM1I-NARoLL2cvMXZ2eXo0MW0QAQ?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAFGAMSBwjrDxAFGAoYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChgI07qV-rjM1I-NARoLL2cvMXZ2eXo0MW0QAQ?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAFGAkSBwjrDxAFGBAYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -8463,48 +8325,29 @@
      "flight": {
       "date": "2027-07-01",
       "return": "2027-07-08",
-      "price": 264,
+      "price": 278,
       "sources": {
-       "fli": 264
+       "viajante": 278
       },
       "check": false,
       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-07-01%20through%202027-07-08",
-      "seen": "2026-12-16T04:05+00:00"
+      "seen": "2026-12-17T16:08+00:00"
      },
      "days": {
-      "2027-07-01": 264,
-      "2027-07-02": 265,
-      "2027-07-05": 265,
-      "2027-07-07": 265,
-      "2027-07-08": 265,
-      "2027-07-09": 265,
-      "2027-07-10": 265,
-      "2027-07-11": 265,
-      "2027-07-12": 264,
-      "2027-07-13": 264,
-      "2027-07-15": 264,
-      "2027-07-16": 264,
-      "2027-07-19": 264,
-      "2027-07-20": 264,
-      "2027-07-21": 264,
-      "2027-07-24": 264,
-      "2027-07-25": 264,
-      "2027-07-26": 264,
-      "2027-07-29": 264,
-      "2027-07-30": 264
+      "2027-07-01": 278
      },
      "alt": {
       "4": {
-       "date": "2027-07-14",
-       "return": "2027-07-18",
+       "date": "2027-07-25",
+       "return": "2027-07-29",
        "price": 264,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-07-14%20through%202027-07-18"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-07-25%20through%202027-07-29"
       },
       "10": {
-       "date": "2027-07-12",
-       "return": "2027-07-22",
+       "date": "2027-07-25",
+       "return": "2027-08-04",
        "price": 264,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-07-12%20through%202027-07-22"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-07-25%20through%202027-08-04"
       }
      },
      "hotels": [
@@ -8537,62 +8380,31 @@
     {
      "month": "2027-08",
      "flight": {
-      "date": "2027-08-01",
-      "return": "2027-08-08",
+      "date": "2027-08-02",
+      "return": "2027-08-09",
       "price": 264,
       "sources": {
-       "fli": 264,
-       "viajante": 264
+       "fli": 264
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-08-01%20through%202027-08-08",
-      "seen": "2026-12-16T04:05+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-08-02%20through%202027-08-09",
+      "seen": "2026-12-17T16:08+00:00"
      },
      "days": {
-      "2027-08-01": 264,
-      "2027-08-02": 264,
-      "2027-08-03": 264,
-      "2027-08-04": 264,
-      "2027-08-05": 264,
-      "2027-08-06": 264,
-      "2027-08-07": 264,
-      "2027-08-08": 264,
-      "2027-08-09": 264,
-      "2027-08-10": 264,
-      "2027-08-11": 264,
-      "2027-08-12": 264,
-      "2027-08-13": 264,
-      "2027-08-14": 264,
-      "2027-08-15": 264,
-      "2027-08-16": 264,
-      "2027-08-17": 264,
-      "2027-08-18": 264,
-      "2027-08-19": 264,
-      "2027-08-20": 264,
-      "2027-08-21": 264,
-      "2027-08-22": 264,
-      "2027-08-23": 264,
-      "2027-08-24": 264,
-      "2027-08-25": 264,
-      "2027-08-26": 264,
-      "2027-08-27": 264,
-      "2027-08-28": 264,
-      "2027-08-29": 264,
-      "2027-08-30": 264,
-      "2027-08-31": 264
+      "2027-08-02": 264
      },
      "alt": {
       "4": {
-       "date": "2027-08-01",
-       "return": "2027-08-05",
+       "date": "2027-08-19",
+       "return": "2027-08-23",
        "price": 264,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-08-01%20through%202027-08-05"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-08-19%20through%202027-08-23"
       },
       "10": {
-       "date": "2027-08-01",
-       "return": "2027-08-11",
+       "date": "2027-08-05",
+       "return": "2027-08-15",
        "price": 264,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-08-01%20through%202027-08-11"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-08-05%20through%202027-08-15"
       }
      },
      "hotels": [
@@ -8601,7 +8413,7 @@
        "total": 308,
        "rating": 4.2,
        "reviews": 453,
-       "url": "https://www.google.com/travel/hotels/entity/ChgI07qV-rjM1I-NARoLL2cvMXZ2eXo0MW0QAQ?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAESBwjrDxAIGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChgI07qV-rjM1I-NARoLL2cvMXZ2eXo0MW0QAQ?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAISBwjrDxAIGAkYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
@@ -8609,7 +8421,7 @@
        "total": 339,
        "rating": 4.0,
        "reviews": 438,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIxZ--zdK4yNvOARoNL2cvMTFjNXh0aGxrcRAB?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAESBwjrDxAIGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChoIxZ--zdK4yNvOARoNL2cvMTFjNXh0aGxrcRAB?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAISBwjrDxAIGAkYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
@@ -8617,7 +8429,7 @@
        "total": 344,
        "rating": 4.2,
        "reviews": 397,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIzprGydfH9bJ8Gg0vZy8xMWw3c3FzZzB6EAE?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAESBwjrDxAIGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChkIzprGydfH9bJ8Gg0vZy8xMWw3c3FzZzB6EAE?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAISBwjrDxAIGAkYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -8625,77 +8437,35 @@
     {
      "month": "2027-09",
      "flight": {
-      "date": "2027-09-01",
-      "return": "2027-09-08",
+      "date": "2027-09-18",
+      "return": "2027-09-25",
       "price": 264,
       "sources": {
        "fli": 264
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-09-01%20through%202027-09-08",
-      "seen": "2026-12-16T04:05+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-09-18%20through%202027-09-25",
+      "seen": "2026-12-17T16:08+00:00"
      },
      "days": {
-      "2027-09-01": 264,
-      "2027-09-02": 264,
-      "2027-09-03": 264,
-      "2027-09-04": 264,
-      "2027-09-05": 264,
-      "2027-09-06": 264,
-      "2027-09-07": 264,
-      "2027-09-08": 264,
-      "2027-09-09": 264,
-      "2027-09-10": 264,
-      "2027-09-11": 264,
-      "2027-09-12": 264,
-      "2027-09-13": 264,
-      "2027-09-14": 264,
-      "2027-09-15": 264,
-      "2027-09-16": 264,
-      "2027-09-17": 264,
-      "2027-09-18": 264,
-      "2027-09-19": 264,
-      "2027-09-20": 264,
-      "2027-09-21": 264,
-      "2027-09-22": 264,
-      "2027-09-23": 264,
-      "2027-09-24": 264,
-      "2027-09-25": 264,
-      "2027-09-26": 264,
-      "2027-09-27": 264,
-      "2027-09-28": 264,
-      "2027-09-29": 264,
-      "2027-09-30": 264
+      "2027-09-18": 264
      },
-     "alt": {
-      "4": {
-       "date": "2027-09-01",
-       "return": "2027-09-05",
-       "price": 264,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-09-01%20through%202027-09-05"
-      },
-      "10": {
-       "date": "2027-09-01",
-       "return": "2027-09-11",
-       "price": 264,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20PTY%20on%202027-09-01%20through%202027-09-11"
-      }
-     },
+     "alt": {},
      "hotels": [
       {
        "name": "Mamallena Panama City",
        "total": 308,
        "rating": 4.2,
        "reviews": 453,
-       "url": "https://www.google.com/travel/hotels/entity/ChgI07qV-rjM1I-NARoLL2cvMXZ2eXo0MW0QAQ?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAESBwjrDxAJGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChgI07qV-rjM1I-NARoLL2cvMXZ2eXo0MW0QAQ?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGBISBwjrDxAJGBkYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Hotel Benidorm Panamá",
        "total": 320,
        "rating": 4.3,
-       "reviews": 841,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIzd3mgaHVkvOQARoML2cvMTJxZmJua3lzEAE?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAESBwjrDxAJGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "reviews": 845,
+       "url": "https://www.google.com/travel/hotels/entity/ChkIzd3mgaHVkvOQARoML2cvMTJxZmJua3lzEAE?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGBISBwjrDxAJGBkYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
@@ -8703,7 +8473,7 @@
        "total": 339,
        "rating": 4.0,
        "reviews": 438,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIxZ--zdK4yNvOARoNL2cvMTFjNXh0aGxrcRAB?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAESBwjrDxAJGAgYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChoIxZ--zdK4yNvOARoNL2cvMTFjNXh0aGxrcRAB?q=Ciudad+de+Panam%C3%A1+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGBISBwjrDxAJGBkYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -8855,7 +8625,7 @@
      "price": 38,
      "orig": "35 EUR",
      "rating": 4.9,
-     "reviews": 2280,
+     "reviews": 2282,
      "url": null,
      "src": "piqod"
     },
@@ -8864,14 +8634,14 @@
      "price": 56,
      "orig": "52 EUR",
      "rating": 4.9,
-     "reviews": 2160,
+     "reviews": 2164,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Canal de Panamá y City Tour con recogida previa en el hotel y entrada al canal incluidos",
      "price": 91,
-     "orig": "84 EUR",
+     "orig": "85 EUR",
      "rating": 4.9,
      "reviews": 1896,
      "url": null,
@@ -8882,13 +8652,13 @@
      "price": 36,
      "orig": "33 EUR",
      "rating": 4.8,
-     "reviews": 2469,
+     "reviews": 2470,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Tour en Panamá al hábitat de la selva de monos y perezosos",
-     "price": 61,
+     "price": 62,
      "orig": "57 EUR",
      "rating": 4.8,
      "reviews": 1992,
@@ -8898,7 +8668,7 @@
     {
      "name": "Combo de océano a océano: safari en barco por el canal, represas de Agua Clara y Gatún",
      "price": 87,
-     "orig": "80 EUR",
+     "orig": "81 EUR",
      "rating": 4.9,
      "reviews": 1827,
      "url": null,
@@ -8906,17 +8676,17 @@
     },
     {
      "name": "Tour en catamarán todo incluido a la isla Taboga desde la ciudad de Panamá",
-     "price": 101,
+     "price": 102,
      "orig": "94 EUR",
      "rating": 4.8,
-     "reviews": 1683,
+     "reviews": 1684,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Tour al Río Chagres y Pueblo Emberá con almuerzo incluido",
      "price": 50,
-     "orig": "46 EUR",
+     "orig": "47 EUR",
      "rating": 4.9,
      "reviews": 1201,
      "url": null,
@@ -8924,10 +8694,10 @@
     },
     {
      "name": "Tour privado por la ciudad de Panamá en un clásico VW Safari",
-     "price": 255,
-     "orig": "236 EUR",
+     "price": 256,
+     "orig": "237 EUR",
      "rating": 5.0,
-     "reviews": 952,
+     "reviews": 954,
      "url": null,
      "src": "piqod"
     },
@@ -9142,18 +8912,48 @@
     {
      "month": "2027-03",
      "flight": {
-      "date": "2027-03-12",
-      "return": "2027-03-19",
-      "price": 431,
+      "date": "2027-03-01",
+      "return": "2027-03-08",
+      "price": 403,
       "sources": {
-       "fli": 431
+       "trvl": 403
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-03-12%20through%202027-03-19",
-      "seen": "2026-12-16T19:51+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-03-01%20through%202027-03-08",
+      "seen": "2026-12-17T16:10+00:00"
      },
      "days": {
-      "2027-03-12": 431
+      "2027-03-01": 403,
+      "2027-03-02": 403,
+      "2027-03-03": 403,
+      "2027-03-04": 403,
+      "2027-03-05": 403,
+      "2027-03-06": 416,
+      "2027-03-07": 404,
+      "2027-03-08": 403,
+      "2027-03-09": 403,
+      "2027-03-10": 403,
+      "2027-03-11": 404,
+      "2027-03-12": 431,
+      "2027-03-13": 431,
+      "2027-03-14": 431,
+      "2027-03-15": 404,
+      "2027-03-16": 404,
+      "2027-03-17": 406,
+      "2027-03-18": 432,
+      "2027-03-19": 561,
+      "2027-03-20": 637,
+      "2027-03-21": 732,
+      "2027-03-22": 431,
+      "2027-03-23": 455,
+      "2027-03-24": 404,
+      "2027-03-25": 404,
+      "2027-03-26": 404,
+      "2027-03-27": 431,
+      "2027-03-28": 431,
+      "2027-03-29": 431,
+      "2027-03-30": 403,
+      "2027-03-31": 404
      },
      "alt": {},
      "hotels": [
@@ -9162,7 +8962,7 @@
        "total": 243,
        "rating": 4.1,
        "reviews": 274,
-       "url": "https://www.google.com/travel/hotels/entity/ChcImIje5aTwlswoGgsvZy8xdjlsY3ZychAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxADGAwSBwjrDxADGBMYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChcImIje5aTwlswoGgsvZy8xdjlsY3ZychAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxADGAESBwjrDxADGAgYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
@@ -9170,15 +8970,15 @@
        "total": 254,
        "rating": 4.1,
        "reviews": 566,
-       "url": "https://www.google.com/travel/hotels/entity/ChoI87-_zsPe5eSWARoNL2cvMTFjbHduY2d0bBAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxADGAwSBwjrDxADGBMYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChoI87-_zsPe5eSWARoNL2cvMTFjbHduY2d0bBAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxADGAESBwjrDxADGAgYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "The Point Hostels - Miraflores",
-       "total": 290,
+       "total": 289,
        "rating": 4.2,
        "reviews": 528,
-       "url": "https://www.google.com/travel/hotels/entity/ChcI3eSY_OSQ05owGgsvZy8xdGdsbnpjbhAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxADGAwSBwjrDxADGBMYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChcI3eSY_OSQ05owGgsvZy8xdGdsbnpjbhAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxADGAESBwjrDxADGAgYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -9186,34 +8986,27 @@
     {
      "month": "2027-04",
      "flight": {
-      "date": "2027-04-06",
-      "return": "2027-04-13",
+      "date": "2027-04-01",
+      "return": "2027-04-08",
       "price": 403,
       "sources": {
        "fli": 403
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-04-06%20through%202027-04-13",
-      "seen": "2026-12-16T19:51+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-04-01%20through%202027-04-08",
+      "seen": "2026-12-17T16:10+00:00"
      },
      "days": {
-      "2027-04-06": 403
+      "2027-04-01": 403
      },
-     "alt": {
-      "10": {
-       "date": "2027-04-25",
-       "return": "2027-05-05",
-       "price": 403,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-04-25%20through%202027-05-05"
-      }
-     },
+     "alt": {},
      "hotels": [
       {
        "name": "Flying Dog Hostel B&B",
        "total": 243,
        "rating": 4.1,
        "reviews": 274,
-       "url": "https://www.google.com/travel/hotels/entity/ChcImIje5aTwlswoGgsvZy8xdjlsY3ZychAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAEGAYSBwjrDxAEGA0YBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChcImIje5aTwlswoGgsvZy8xdjlsY3ZychAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAEGAESBwjrDxAEGAgYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
@@ -9221,7 +9014,7 @@
        "total": 254,
        "rating": 4.1,
        "reviews": 566,
-       "url": "https://www.google.com/travel/hotels/entity/ChoI87-_zsPe5eSWARoNL2cvMTFjbHduY2d0bBAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAEGAYSBwjrDxAEGA0YBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChoI87-_zsPe5eSWARoNL2cvMTFjbHduY2d0bBAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAEGAESBwjrDxAEGAgYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
@@ -9229,7 +9022,7 @@
        "total": 290,
        "rating": 4.2,
        "reviews": 528,
-       "url": "https://www.google.com/travel/hotels/entity/ChcI3eSY_OSQ05owGgsvZy8xdGdsbnpjbhAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAEGAYSBwjrDxAEGA0YBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChcI3eSY_OSQ05owGgsvZy8xdGdsbnpjbhAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAEGAESBwjrDxAEGAgYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -9374,88 +9167,44 @@
     {
      "month": "2027-07",
      "flight": {
-      "date": "2027-07-01",
-      "return": "2027-07-08",
+      "date": "2027-07-24",
+      "return": "2027-07-31",
       "price": 455,
       "sources": {
-       "fli": 455,
-       "viajante": 455
+       "fli": 455
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-07-01%20through%202027-07-08",
-      "seen": "2026-12-16T04:15+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-07-24%20through%202027-07-31",
+      "seen": "2026-12-17T16:10+00:00"
      },
      "days": {
-      "2027-07-01": 455,
-      "2027-07-02": 457,
-      "2027-07-03": 458,
-      "2027-07-04": 458,
-      "2027-07-05": 458,
-      "2027-07-06": 458,
-      "2027-07-07": 458,
-      "2027-07-08": 458,
-      "2027-07-09": 458,
-      "2027-07-10": 458,
-      "2027-07-11": 531,
-      "2027-07-12": 455,
-      "2027-07-13": 455,
-      "2027-07-14": 455,
-      "2027-07-15": 455,
-      "2027-07-16": 455,
-      "2027-07-17": 455,
-      "2027-07-18": 455,
-      "2027-07-19": 455,
-      "2027-07-20": 455,
-      "2027-07-21": 455,
-      "2027-07-22": 455,
-      "2027-07-23": 455,
-      "2027-07-24": 455,
-      "2027-07-25": 455,
-      "2027-07-26": 455,
-      "2027-07-27": 455,
-      "2027-07-28": 455,
-      "2027-07-29": 455,
-      "2027-07-30": 455,
-      "2027-07-31": 455
+      "2027-07-24": 455
      },
-     "alt": {
-      "4": {
-       "date": "2027-07-01",
-       "return": "2027-07-05",
-       "price": 455,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-07-01%20through%202027-07-05"
-      },
-      "10": {
-       "date": "2027-07-12",
-       "return": "2027-07-22",
-       "price": 455,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-07-12%20through%202027-07-22"
-      }
-     },
+     "alt": {},
      "hotels": [
       {
-       "name": "Naia Hotel Miraflores",
-       "total": 217,
-       "rating": 4.3,
-       "reviews": 1816,
-       "url": "https://www.booking.com/hotel/pe/naia-hotel-miraflores.html?checkin=2027-07-01&checkout=2027-07-08&group_adults=4",
-       "src": "trvl"
+       "name": "Flying Dog Hostel B&B",
+       "total": 243,
+       "rating": 4.1,
+       "reviews": 274,
+       "url": "https://www.google.com/travel/hotels/entity/ChcImIje5aTwlswoGgsvZy8xdjlsY3ZychAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAHGBgSBwjrDxAHGB8YBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       },
       {
-       "name": "Viajero Lima Miraflores Hostels",
-       "total": 217,
-       "rating": 4.8,
-       "reviews": 124,
-       "url": "https://www.google.com/travel/hotels/Miraflores%2C%20Lima?q=Miraflores%2C+Lima+hotels&dates=2027-07-01,2027-07-08",
-       "src": "trvl"
+       "name": "Waikiki Hostel Lima",
+       "total": 254,
+       "rating": 4.1,
+       "reviews": 566,
+       "url": "https://www.google.com/travel/hotels/entity/ChoI87-_zsPe5eSWARoNL2cvMTFjbHduY2d0bBAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAHGBgSBwjrDxAHGB8YBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       },
       {
-       "name": "ibis budget Lima Miraflores",
-       "total": 245,
-       "rating": 4.4,
-       "reviews": 1120,
-       "url": "https://www.google.com/travel/hotels/Miraflores%2C%20Lima?q=Miraflores%2C+Lima+hotels&dates=2027-07-01,2027-07-08",
-       "src": "trvl"
+       "name": "The Point Hostels - Miraflores",
+       "total": 290,
+       "rating": 4.2,
+       "reviews": 528,
+       "url": "https://www.google.com/travel/hotels/entity/ChcI3eSY_OSQ05owGgsvZy8xdGdsbnpjbhAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAHGBgSBwjrDxAHGB8YBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       }
      ]
     },
@@ -9536,25 +9285,35 @@
     {
      "month": "2027-09",
      "flight": {
-      "date": "2027-09-19",
-      "return": "2027-09-26",
-      "price": 454,
+      "date": "2027-09-02",
+      "return": "2027-09-09",
+      "price": 455,
       "sources": {
-       "fli": 454
+       "fli": 455
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-09-19%20through%202027-09-26",
-      "seen": "2026-12-16T19:51+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-09-02%20through%202027-09-09",
+      "seen": "2026-12-17T16:10+00:00"
      },
      "days": {
-      "2027-09-19": 454
+      "2027-09-02": 455,
+      "2027-09-12": 455,
+      "2027-09-19": 455,
+      "2027-09-22": 455,
+      "2027-09-23": 455
      },
      "alt": {
-      "10": {
-       "date": "2027-09-05",
-       "return": "2027-09-15",
+      "4": {
+       "date": "2027-09-19",
+       "return": "2027-09-23",
        "price": 455,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-09-05%20through%202027-09-15"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-09-19%20through%202027-09-23"
+      },
+      "10": {
+       "date": "2027-09-03",
+       "return": "2027-09-13",
+       "price": 455,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-09-03%20through%202027-09-13"
       }
      },
      "hotels": [
@@ -9563,7 +9322,7 @@
        "total": 243,
        "rating": 4.1,
        "reviews": 274,
-       "url": "https://www.google.com/travel/hotels/entity/ChcImIje5aTwlswoGgsvZy8xdjlsY3ZychAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGBMSBwjrDxAJGBoYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChcImIje5aTwlswoGgsvZy8xdjlsY3ZychAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAISBwjrDxAJGAkYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
@@ -9571,7 +9330,7 @@
        "total": 254,
        "rating": 4.1,
        "reviews": 566,
-       "url": "https://www.google.com/travel/hotels/entity/ChoI87-_zsPe5eSWARoNL2cvMTFjbHduY2d0bBAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGBMSBwjrDxAJGBoYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChoI87-_zsPe5eSWARoNL2cvMTFjbHduY2d0bBAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAISBwjrDxAJGAkYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
@@ -9579,7 +9338,7 @@
        "total": 290,
        "rating": 4.2,
        "reviews": 528,
-       "url": "https://www.google.com/travel/hotels/entity/ChcI3eSY_OSQ05owGgsvZy8xdGdsbnpjbhAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGBMSBwjrDxAJGBoYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChcI3eSY_OSQ05owGgsvZy8xdGdsbnpjbhAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAISBwjrDxAJGAkYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -9587,87 +9346,61 @@
     {
      "month": "2027-10",
      "flight": {
-      "date": "2027-10-01",
-      "return": "2027-10-08",
+      "date": "2027-10-08",
+      "return": "2027-10-15",
       "price": 455,
       "sources": {
        "fli": 455
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-10-01%20through%202027-10-08",
-      "seen": "2026-12-16T04:15+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-10-08%20through%202027-10-15",
+      "seen": "2026-12-17T16:10+00:00"
      },
      "days": {
-      "2027-10-01": 455,
-      "2027-10-02": 455,
-      "2027-10-03": 455,
-      "2027-10-04": 455,
-      "2027-10-05": 455,
-      "2027-10-06": 455,
-      "2027-10-07": 455,
       "2027-10-08": 455,
-      "2027-10-09": 455,
-      "2027-10-10": 455,
-      "2027-10-11": 455,
-      "2027-10-12": 455,
-      "2027-10-13": 455,
-      "2027-10-14": 455,
-      "2027-10-15": 455,
-      "2027-10-16": 455,
-      "2027-10-17": 455,
-      "2027-10-18": 455,
-      "2027-10-19": 455,
-      "2027-10-20": 455,
       "2027-10-21": 455,
-      "2027-10-22": 455,
-      "2027-10-23": 455,
-      "2027-10-24": 455,
       "2027-10-25": 455,
-      "2027-10-26": 455,
       "2027-10-27": 455,
-      "2027-10-28": 455,
-      "2027-10-29": 455,
-      "2027-10-30": 455,
-      "2027-10-31": 455
+      "2027-10-29": 455
      },
      "alt": {
       "4": {
-       "date": "2027-10-01",
-       "return": "2027-10-05",
+       "date": "2027-10-12",
+       "return": "2027-10-16",
        "price": 455,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-10-01%20through%202027-10-05"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-10-12%20through%202027-10-16"
       },
       "10": {
-       "date": "2027-10-01",
-       "return": "2027-10-11",
+       "date": "2027-10-13",
+       "return": "2027-10-23",
        "price": 455,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-10-01%20through%202027-10-11"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20LIM%20on%202027-10-13%20through%202027-10-23"
       }
      },
      "hotels": [
       {
-       "name": "Casa Porta",
-       "total": 410,
-       "rating": 4.2,
-       "reviews": 1903,
-       "url": "https://www.booking.com/hotel/pe/hostal-porta.html?checkin=2027-10-01&checkout=2027-10-08&group_adults=4",
-       "src": "trvl"
+       "name": "Flying Dog Hostel B&B",
+       "total": 243,
+       "rating": 4.1,
+       "reviews": 274,
+       "url": "https://www.google.com/travel/hotels/entity/ChcImIje5aTwlswoGgsvZy8xdjlsY3ZychAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAgSBwjrDxAKGA8YBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       },
       {
-       "name": "Moderno departamento Miraflores 360",
-       "total": 682,
-       "rating": 4.8,
-       "reviews": 139,
-       "url": "https://www.booking.com/hotel/pe/moderno-departamento-miraflores-360-lima.html?checkin=2027-10-01&checkout=2027-10-08&group_adults=4",
-       "src": "trvl"
+       "name": "Waikiki Hostel Lima",
+       "total": 276,
+       "rating": 4.1,
+       "reviews": 566,
+       "url": "https://www.google.com/travel/hotels/entity/ChoI87-_zsPe5eSWARoNL2cvMTFjbHduY2d0bBAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAgSBwjrDxAKGA8YBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       },
       {
-       "name": "La Casa del Viajero",
-       "total": 724,
+       "name": "The Point Hostels - Miraflores",
+       "total": 290,
        "rating": 4.2,
-       "reviews": 556,
-       "url": "https://www.booking.com/hotel/pe/la-casa-del-viajero.html?checkin=2027-10-01&checkout=2027-10-08&group_adults=4",
-       "src": "trvl"
+       "reviews": 528,
+       "url": "https://www.google.com/travel/hotels/entity/ChcI3eSY_OSQ05owGgsvZy8xdGdsbnpjbhAB?q=Miraflores%2C+Lima+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAKGAgSBwjrDxAKGA8YBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       }
      ]
     },
@@ -9727,10 +9460,10 @@
    "activities": [
     {
      "name": "Lima Ultimate Food Tour Peruano",
-     "price": 107,
-     "orig": "99 EUR",
+     "price": 108,
+     "orig": "100 EUR",
      "rating": 5.0,
-     "reviews": 3349,
+     "reviews": 3350,
      "url": null,
      "src": "piqod"
     },
@@ -9739,25 +9472,25 @@
      "price": 56,
      "orig": "52 EUR",
      "rating": 4.9,
-     "reviews": 7079,
+     "reviews": 7089,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Excursión premium de un día a Paracas y Huacachina desde Lima con brindis al atardecer",
-     "price": 101,
+     "price": 102,
      "orig": "94 EUR",
      "rating": 4.9,
-     "reviews": 10788,
+     "reviews": 10790,
      "url": null,
      "src": "piqod"
     },
     {
-     "name": "Clase de cocina número uno en Lima: ¡prepara ceviche, causa y pisco sour!",
-     "price": 60,
+     "name": "Clase de cocina número 1 en Lima: ¡prepara ceviche, causa y pisco sour!",
+     "price": 61,
      "orig": "56 EUR",
      "rating": 5.0,
-     "reviews": 1827,
+     "reviews": 1831,
      "url": null,
      "src": "piqod"
     },
@@ -9772,7 +9505,7 @@
     },
     {
      "name": "Tour exclusivo de Paracas y Huacachina al atardecer.",
-     "price": 138,
+     "price": 139,
      "orig": "128 EUR",
      "rating": 4.9,
      "reviews": 1710,
@@ -9781,7 +9514,7 @@
     },
     {
      "name": "Tour premium a Paracas y Huacachina da Lima",
-     "price": 65,
+     "price": 66,
      "orig": "61 EUR",
      "rating": 4.9,
      "reviews": 1257,
@@ -9791,7 +9524,7 @@
     {
      "name": "Tour de comida callejera, mercado y restaurantes antiguos en el centro histórico de Lima",
      "price": 71,
-     "orig": "65 EUR",
+     "orig": "66 EUR",
      "rating": 4.9,
      "reviews": 1091,
      "url": null,
@@ -9808,8 +9541,8 @@
     },
     {
      "name": "La experiencia Lima completa: historia, cultura y sabores.",
-     "price": 112,
-     "orig": "104 EUR",
+     "price": 113,
+     "orig": "105 EUR",
      "rating": 5.0,
      "reviews": 851,
      "url": null,
@@ -9828,50 +9561,54 @@
     {
      "month": "2026-12",
      "flight": {
-      "date": "2026-12-21",
-      "return": "2026-12-28",
-      "price": 1342,
+      "date": "2026-12-29",
+      "return": "2027-01-05",
+      "price": 1174,
       "sources": {
-       "fli": 1342
+       "trvl": 1174
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202026-12-21%20through%202026-12-28",
-      "seen": "2026-12-16T20:20+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202026-12-29%20through%202027-01-05",
+      "seen": "2026-12-17T16:53+00:00"
      },
      "days": {
-      "2026-12-21": 1342
+      "2026-12-20": 1409,
+      "2026-12-21": 1462,
+      "2026-12-22": 1286,
+      "2026-12-23": 1462,
+      "2026-12-24": 1292,
+      "2026-12-25": 1212,
+      "2026-12-26": 1555,
+      "2026-12-27": 1345,
+      "2026-12-28": 1567,
+      "2026-12-29": 1174,
+      "2026-12-30": 1535,
+      "2026-12-31": 1442
      },
-     "alt": {
-      "10": {
-       "date": "2026-12-31",
-       "return": "2027-01-10",
-       "price": 1189,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202026-12-31%20through%202027-01-10"
-      }
-     },
+     "alt": {},
      "hotels": [
       {
-       "name": "Malevo Muraña Hostel",
-       "total": 485,
-       "rating": 4.4,
-       "reviews": 586,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIqpP6guSpvqypARoNL2cvMTFkZjExN2dzMBAB?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjqDxAMGBUSBwjqDxAMGBwYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "il Vero Hostel",
+       "total": 574,
+       "rating": 4.5,
+       "reviews": 198,
+       "url": "https://www.google.com/travel/hotels/entity/ChoInbXGrsWCkMG_ARoNL2cvMTFmcXA4MXNsehAB?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjqDxAMGB0SBwjrDxABGAUYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
-       "name": "MiBAQ Hostel Palermo",
-       "total": 533,
-       "rating": 4.3,
-       "reviews": 166,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIoqafkdqdm_y5ARoNL2cvMTFzdms1bXl0ZxAB?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjqDxAMGBUSBwjqDxAMGBwYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Miliño Apart Hotel",
+       "total": 635,
+       "rating": 4.1,
+       "reviews": 803,
+       "url": "https://www.google.com/travel/hotels/entity/ChgIwaCU45L1j_W1ARoLL2cvMXRkazZjMzcQAQ?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjqDxAMGB0SBwjrDxABGAUYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "Play Hostel SOHO",
-       "total": 624,
+       "total": 673,
        "rating": 4.1,
        "reviews": 660,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIsN7R-7KVxb9RGg0vZy8xMWMyeThuaHY2EAE?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjqDxAMGBUSBwjqDxAMGBwYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChkIsN7R-7KVxb9RGg0vZy8xMWMyeThuaHY2EAE?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjqDxAMGB0SBwjrDxABGAUYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -10171,56 +9908,44 @@
     {
      "month": "2027-06",
      "flight": {
-      "date": "2027-06-14",
-      "return": "2027-06-21",
-      "price": 596,
+      "date": "2027-06-04",
+      "return": "2027-06-11",
+      "price": 598,
       "sources": {
-       "fli": 596
+       "fli": 598
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202027-06-14%20through%202027-06-21",
-      "seen": "2026-12-16T20:20+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202027-06-04%20through%202027-06-11",
+      "seen": "2026-12-17T16:53+00:00"
      },
      "days": {
-      "2027-06-14": 596
+      "2027-06-04": 598,
+      "2027-06-10": 598
      },
-     "alt": {
-      "4": {
-       "date": "2027-06-22",
-       "return": "2027-06-26",
-       "price": 545,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202027-06-22%20through%202027-06-26"
-      },
-      "10": {
-       "date": "2027-06-19",
-       "return": "2027-06-29",
-       "price": 545,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202027-06-19%20through%202027-06-29"
-      }
-     },
+     "alt": {},
      "hotels": [
       {
        "name": "Play Hostel SOHO",
-       "total": 552,
+       "total": 557,
        "rating": 4.1,
        "reviews": 660,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIsN7R-7KVxb9RGg0vZy8xMWMyeThuaHY2EAE?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGA4SBwjrDxAGGBUYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChkIsN7R-7KVxb9RGg0vZy8xMWMyeThuaHY2EAE?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAQSBwjrDxAGGAsYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "MiBAQ Hostel Palermo",
        "total": 617,
        "rating": 4.3,
-       "reviews": 166,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIoqafkdqdm_y5ARoNL2cvMTFzdms1bXl0ZxAB?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGA4SBwjrDxAGGBUYBzICEAAqCwoHOgNVU0QgARoA",
+       "reviews": 167,
+       "url": "https://www.google.com/travel/hotels/entity/ChoIoqafkdqdm_y5ARoNL2cvMTFzdms1bXl0ZxAB?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAQSBwjrDxAGGAsYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
-       "name": "PH Palermo Hostel",
-       "total": 649,
-       "rating": 4.7,
-       "reviews": 241,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIjom8nbyFirthGg0vZy8xMWwyeDNfZGtjEAE?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGA4SBwjrDxAGGBUYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Miliño Apart Hotel",
+       "total": 637,
+       "rating": 4.1,
+       "reviews": 803,
+       "url": "https://www.google.com/travel/hotels/entity/ChgIwaCU45L1j_W1ARoLL2cvMXRkazZjMzcQAQ?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAQSBwjrDxAGGAsYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -10311,86 +10036,43 @@
     {
      "month": "2027-08",
      "flight": {
-      "date": "2027-08-05",
-      "return": "2027-08-12",
-      "price": 648,
+      "date": "2027-08-28",
+      "return": "2027-09-04",
+      "price": 650,
       "sources": {
-       "trvl": 648
+       "fli": 650
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202027-08-05%20through%202027-08-12",
-      "seen": "2026-12-16T20:20+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202027-08-28%20through%202027-09-04",
+      "seen": "2026-12-17T16:53+00:00"
      },
      "days": {
-      "2027-08-01": 784,
-      "2027-08-02": 705,
-      "2027-08-03": 724,
-      "2027-08-04": 650,
-      "2027-08-05": 648,
-      "2027-08-06": 648,
-      "2027-08-07": 648,
-      "2027-08-08": 648,
-      "2027-08-09": 648,
-      "2027-08-10": 648,
-      "2027-08-11": 648,
-      "2027-08-12": 648,
-      "2027-08-13": 648,
-      "2027-08-14": 648,
-      "2027-08-15": 648,
-      "2027-08-16": 648,
-      "2027-08-17": 648,
-      "2027-08-18": 648,
-      "2027-08-19": 648,
-      "2027-08-20": 648,
-      "2027-08-21": 648,
-      "2027-08-22": 648,
-      "2027-08-23": 648,
-      "2027-08-24": 648,
-      "2027-08-25": 648,
-      "2027-08-26": 648,
-      "2027-08-27": 648,
-      "2027-08-28": 648,
-      "2027-08-29": 648,
-      "2027-08-30": 648,
-      "2027-08-31": 648
+      "2027-08-28": 650
      },
-     "alt": {
-      "4": {
-       "date": "2027-08-05",
-       "return": "2027-08-09",
-       "price": 648,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202027-08-05%20through%202027-08-09"
-      },
-      "10": {
-       "date": "2027-08-14",
-       "return": "2027-08-24",
-       "price": 648,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202027-08-14%20through%202027-08-24"
-      }
-     },
+     "alt": {},
      "hotels": [
-      {
-       "name": "Syrah Studios",
-       "total": 440,
-       "rating": 4.2,
-       "reviews": 661,
-       "url": "https://www.booking.com/hotel/ar/palermo-studios.html?checkin=2027-08-05&checkout=2027-08-12&group_adults=4",
-       "src": "trvl"
-      },
       {
        "name": "Departamento 2 amb para 5 personas con cochera se abona aparte",
        "total": 498,
        "rating": 4.5,
        "reviews": 131,
-       "url": "https://www.booking.com/hotel/ar/departamento-2-amb-para-5-personas-cochera-a-1-cuadra-se-abona-aparte.html?checkin=2027-08-05&checkout=2027-08-12&group_adults=4",
+       "url": "https://www.booking.com/hotel/ar/departamento-2-amb-para-5-personas-cochera-a-1-cuadra-se-abona-aparte.html?checkin=2027-08-28&checkout=2027-09-04&group_adults=4",
        "src": "trvl"
       },
       {
        "name": "Play Hostel SOHO",
-       "total": 513,
+       "total": 542,
        "rating": 4.1,
        "reviews": 660,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIsN7R-7KVxb9RGg0vZy8xMWMyeThuaHY2EAE?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGAUSBwjrDxAIGAwYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChkIsN7R-7KVxb9RGg0vZy8xMWMyeThuaHY2EAE?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGBwSBwjrDxAJGAQYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
+      },
+      {
+       "name": "MiBAQ Hostel Palermo",
+       "total": 617,
+       "rating": 4.3,
+       "reviews": 167,
+       "url": "https://www.google.com/travel/hotels/entity/ChoIoqafkdqdm_y5ARoNL2cvMTFzdms1bXl0ZxAB?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAIGBwSBwjrDxAJGAQYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -10398,57 +10080,50 @@
     {
      "month": "2027-09",
      "flight": {
-      "date": "2027-09-03",
-      "return": "2027-09-10",
-      "price": 648,
+      "date": "2027-09-01",
+      "return": "2027-09-08",
+      "price": 650,
       "sources": {
-       "fli": 648
+       "fli": 650
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202027-09-03%20through%202027-09-10",
-      "seen": "2026-12-16T20:20+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202027-09-01%20through%202027-09-08",
+      "seen": "2026-12-17T16:53+00:00"
      },
      "days": {
-      "2027-09-03": 648,
-      "2027-09-27": 648
+      "2027-09-01": 650
      },
      "alt": {
-      "4": {
-       "date": "2027-09-10",
-       "return": "2027-09-14",
-       "price": 648,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202027-09-10%20through%202027-09-14"
-      },
       "10": {
-       "date": "2027-09-04",
-       "return": "2027-09-14",
-       "price": 648,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202027-09-04%20through%202027-09-14"
+       "date": "2027-09-26",
+       "return": "2027-10-06",
+       "price": 650,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20EZE%20on%202027-09-26%20through%202027-10-06"
       }
      },
      "hotels": [
+      {
+       "name": "Departamento 2 amb para 5 personas con cochera se abona aparte",
+       "total": 498,
+       "rating": 4.5,
+       "reviews": 131,
+       "url": "https://www.booking.com/hotel/ar/departamento-2-amb-para-5-personas-cochera-a-1-cuadra-se-abona-aparte.html?checkin=2027-09-01&checkout=2027-09-08&group_adults=4",
+       "src": "trvl"
+      },
       {
        "name": "Play Hostel SOHO",
        "total": 586,
        "rating": 4.1,
        "reviews": 660,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIsN7R-7KVxb9RGg0vZy8xMWMyeThuaHY2EAE?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAMSBwjrDxAJGAoYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChkIsN7R-7KVxb9RGg0vZy8xMWMyeThuaHY2EAE?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAESBwjrDxAJGAgYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "MiBAQ Hostel Palermo",
        "total": 617,
        "rating": 4.3,
-       "reviews": 166,
-       "url": "https://www.google.com/travel/hotels/entity/ChoIoqafkdqdm_y5ARoNL2cvMTFzdms1bXl0ZxAB?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAMSBwjrDxAJGAoYBzICEAAqCwoHOgNVU0QgARoA",
-       "src": "viajante"
-      },
-      {
-       "name": "PH Palermo Hostel",
-       "total": 649,
-       "rating": 4.7,
-       "reviews": 241,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIjom8nbyFirthGg0vZy8xMWwyeDNfZGtjEAE?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAMSBwjrDxAJGAoYBzICEAAqCwoHOgNVU0QgARoA",
+       "reviews": 167,
+       "url": "https://www.google.com/travel/hotels/entity/ChoIoqafkdqdm_y5ARoNL2cvMTFzdms1bXl0ZxAB?q=Palermo%2C+Buenos+Aires+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAESBwjrDxAJGAgYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -10576,52 +10251,52 @@
     {
      "name": "Aventura gastronómica local en Buenos Aires con Sherpa Food Tours",
      "price": 91,
-     "orig": "84 EUR",
+     "orig": "85 EUR",
      "rating": 5.0,
-     "reviews": 8718,
+     "reviews": 8729,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Tour privado por la ciudad de Buenos Aires con guía local.",
-     "price": 152,
-     "orig": "141 EUR",
+     "price": 153,
+     "orig": "142 EUR",
      "rating": 4.9,
-     "reviews": 4180,
+     "reviews": 4187,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Íntimo espectáculo de tango subterráneo a cargo de Secreto Tango Society",
      "price": 87,
-     "orig": "80 EUR",
+     "orig": "81 EUR",
      "rating": 5.0,
-     "reviews": 1806,
+     "reviews": 1812,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Supper Club Argentino con 16 platos y maridaje de vinos",
-     "price": 101,
+     "price": 102,
      "orig": "94 EUR",
      "rating": 5.0,
-     "reviews": 1723,
+     "reviews": 1725,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Clase de cocina con Empanadas Steak & Flan por Experiencia Argentina",
-     "price": 66,
+     "price": 67,
      "orig": "62 EUR",
      "rating": 5.0,
-     "reviews": 1611,
+     "reviews": 1612,
      "url": null,
      "src": "piqod"
     },
     {
      "name": "Explorando la comida callejera y el mercado de San Telmo con Sherpa Food Tour",
      "price": 71,
-     "orig": "65 EUR",
+     "orig": "66 EUR",
      "rating": 5.0,
      "reviews": 1227,
      "url": null,
@@ -10629,8 +10304,8 @@
     },
     {
      "name": "Barbecue argentino con Betty e Marcelo a Buenos Aires",
-     "price": 112,
-     "orig": "104 EUR",
+     "price": 113,
+     "orig": "105 EUR",
      "rating": 5.0,
      "reviews": 1021,
      "url": null,
@@ -10656,7 +10331,7 @@
     },
     {
      "name": "Espectáculo Señor Tango",
-     "price": 43,
+     "price": 44,
      "orig": "40 EUR",
      "rating": 4.6,
      "reviews": 136,
@@ -10665,8 +10340,8 @@
     },
     {
      "name": "Espectáculo de tango porteño",
-     "price": 40,
-     "orig": "37 EUR",
+     "price": 41,
+     "orig": "38 EUR",
      "rating": 4.5,
      "reviews": 144,
      "url": null,
@@ -11527,7 +11202,7 @@
      "price": 2,
      "orig": "1 EUR",
      "rating": 5.0,
-     "reviews": 7883,
+     "reviews": 7887,
      "url": null,
      "src": "piqod"
     },
@@ -11536,7 +11211,7 @@
      "price": 3,
      "orig": "3 EUR",
      "rating": 5.0,
-     "reviews": 2951,
+     "reviews": 2952,
      "url": null,
      "src": "piqod"
     },
@@ -11545,7 +11220,7 @@
      "price": 68,
      "orig": "63 EUR",
      "rating": 5.0,
-     "reviews": 3873,
+     "reviews": 3874,
      "url": null,
      "src": "piqod"
     },
@@ -11563,16 +11238,7 @@
      "price": 85,
      "orig": "79 EUR",
      "rating": 4.9,
-     "reviews": 5869,
-     "url": null,
-     "src": "piqod"
-    },
-    {
-     "name": "Tres ciudades en un día: Segovia, Ávila y Toledo desde Madrid",
-     "price": 78,
-     "orig": "72 EUR",
-     "rating": 4.8,
-     "reviews": 11712,
+     "reviews": 5870,
      "url": null,
      "src": "piqod"
     },
@@ -11581,7 +11247,16 @@
      "price": 85,
      "orig": "79 EUR",
      "rating": 4.8,
-     "reviews": 12460,
+     "reviews": 12469,
+     "url": null,
+     "src": "piqod"
+    },
+    {
+     "name": "Tres ciudades en un día: Segovia, Ávila y Toledo desde Madrid",
+     "price": 87,
+     "orig": "81 EUR",
+     "rating": 4.8,
+     "reviews": 11714,
      "url": null,
      "src": "piqod"
     },
@@ -11600,7 +11275,7 @@
      "orig": "26 EUR",
      "rating": 4.7,
      "reviews": 2774,
-     "url": "https://www.tickadoo.com/es/madrid/madrid-parque-de-atracciones-theme-park-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=9dcc772a-9690-49ed-ba99-d97ef7dda850",
+     "url": "https://www.tickadoo.com/es/madrid/madrid-parque-de-atracciones-theme-park-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=cae02cd9-ba69-4779-9072-4298f66eccf5",
      "src": "tickadoo"
     },
     {
@@ -11618,7 +11293,7 @@
      "orig": "34 EUR",
      "rating": 4.7,
      "reviews": 6617,
-     "url": "https://www.tickadoo.com/es/madrid/parque-warner-madrid-entry-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=9dcc772a-9690-49ed-ba99-d97ef7dda850",
+     "url": "https://www.tickadoo.com/es/madrid/parque-warner-madrid-entry-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=cae02cd9-ba69-4779-9072-4298f66eccf5",
      "src": "tickadoo"
     },
     {
@@ -12389,10 +12064,10 @@
     },
     {
      "name": "Excursión guiada de un día a Montserrat, Girona y Costa Brava desde Barcelona",
-     "price": 92,
-     "orig": "85 EUR",
+     "price": 86,
+     "orig": "80 EUR",
      "rating": 4.9,
-     "reviews": 7764,
+     "reviews": 7767,
      "url": null,
      "src": "piqod"
     },
@@ -12401,7 +12076,7 @@
      "price": 107,
      "orig": "99 EUR",
      "rating": 4.9,
-     "reviews": 19504,
+     "reviews": 19506,
      "url": null,
      "src": "piqod"
     },
@@ -12428,7 +12103,7 @@
      "price": 79,
      "orig": "74 EUR",
      "rating": 4.8,
-     "reviews": 11831,
+     "reviews": 11833,
      "url": null,
      "src": "piqod"
     },
@@ -12437,8 +12112,8 @@
      "price": 9,
      "orig": "8 EUR",
      "rating": 4.7,
-     "reviews": 5152,
-     "url": "https://www.tickadoo.com/es/barcelona/barcelona-aerobus-airport-city-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=e771e037-d9a7-4e65-ba4d-c64940efab7d",
+     "reviews": 5188,
+     "url": "https://www.tickadoo.com/es/barcelona/barcelona-aerobus-airport-city-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=ab10176c-2bd6-40af-ba89-50e1c9974b43",
      "src": "tickadoo"
     },
     {
@@ -12446,7 +12121,7 @@
      "price": 31,
      "orig": "29 EUR",
      "rating": 4.7,
-     "reviews": 10492,
+     "reviews": 10493,
      "url": null,
      "src": "piqod"
     },
@@ -12455,7 +12130,7 @@
      "price": 33,
      "orig": "31 EUR",
      "rating": 4.7,
-     "reviews": 16783,
+     "reviews": 16786,
      "url": null,
      "src": "piqod"
     }
@@ -12792,43 +12467,58 @@
     {
      "month": "2027-06",
      "flight": {
-      "date": "2027-06-25",
-      "return": "2027-07-02",
-      "price": 1020,
+      "date": "2027-06-10",
+      "return": "2027-06-17",
+      "price": 912,
       "sources": {
-       "fli": 1020
+       "fli": 912
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CDG%20on%202027-06-25%20through%202027-07-02",
-      "seen": "2026-12-16T20:39+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CDG%20on%202027-06-10%20through%202027-06-17",
+      "seen": "2026-12-17T17:04+00:00"
      },
      "days": {
-      "2027-06-25": 1020
+      "2027-06-10": 912,
+      "2027-06-21": 1040,
+      "2027-06-22": 1027
      },
-     "alt": {},
+     "alt": {
+      "4": {
+       "date": "2027-06-06",
+       "return": "2027-06-10",
+       "price": 912,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CDG%20on%202027-06-06%20through%202027-06-10"
+      },
+      "10": {
+       "date": "2027-06-13",
+       "return": "2027-06-23",
+       "price": 912,
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CDG%20on%202027-06-13%20through%202027-06-23"
+      }
+     },
      "hotels": [
       {
-       "name": "Star Of Life",
-       "total": 1387,
-       "rating": 4.7,
-       "reviews": 116,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIvKCnk-bL3vVKGg0vZy8xMWR6ZGQwNjVtEAE?q=Par%C3%ADs%2C+Francia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGBkSBwjrDxAHGAIYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Le Ruisseau Hotel",
+       "total": 1235,
+       "rating": 4.4,
+       "reviews": 508,
+       "url": "https://www.google.com/travel/hotels/entity/ChgIzKWot-67nLXJARoLL2cvMXRoZ2dia3MQAQ?q=Par%C3%ADs%2C+Francia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAoSBwjrDxAGGBEYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
+      },
+      {
+       "name": "Residhome Saint Ouen",
+       "total": 1440,
+       "rating": 4.2,
+       "reviews": 370,
+       "url": "https://www.google.com/travel/hotels/entity/ChkIsdX2p9LUm-8WGg0vZy8xMWh6bjR5Nm0xEAE?q=Par%C3%ADs%2C+Francia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAoSBwjrDxAGGBEYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
        "name": "JO&JOE Paris Gentilly",
-       "total": 1431,
+       "total": 1450,
        "rating": 4.4,
-       "reviews": 5644,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIy5q-tZ-KsLYZGg0vZy8xMWd5MXR3Y2d6EAE?q=Par%C3%ADs%2C+Francia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGBkSBwjrDxAHGAIYBzICEAAqCwoHOgNVU0QgARoA",
-       "src": "viajante"
-      },
-      {
-       "name": "Aparthotel Adagio Access Paris Quai d'Ivry",
-       "total": 1461,
-       "rating": 4.1,
-       "reviews": 2535,
-       "url": "https://www.google.com/travel/hotels/entity/ChgIsLmv6vf3z-G2ARoLL2cvMXRsdGxwbTMQAQ?q=Par%C3%ADs%2C+Francia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGBkSBwjrDxAHGAIYBzICEAAqCwoHOgNVU0QgARoA",
+       "reviews": 5645,
+       "url": "https://www.google.com/travel/hotels/entity/ChkIy5q-tZ-KsLYZGg0vZy8xMWd5MXR3Y2d6EAE?q=Par%C3%ADs%2C+Francia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAoSBwjrDxAGGBEYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -12836,48 +12526,34 @@
     {
      "month": "2027-07",
      "flight": {
-      "date": "2027-07-13",
-      "return": "2027-07-20",
-      "price": 1011,
+      "date": "2027-07-15",
+      "return": "2027-07-22",
+      "price": 1027,
       "sources": {
-       "fli": 1011
+       "fli": 1027
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CDG%20on%202027-07-13%20through%202027-07-20",
-      "seen": "2026-12-16T04:37+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CDG%20on%202027-07-15%20through%202027-07-22",
+      "seen": "2026-12-17T17:04+00:00"
      },
      "days": {
-      "2027-07-01": 1047,
-      "2027-07-02": 1059,
-      "2027-07-04": 1385,
-      "2027-07-05": 1245,
-      "2027-07-06": 1028,
-      "2027-07-07": 1113,
-      "2027-07-08": 1028,
-      "2027-07-09": 1067,
-      "2027-07-10": 1107,
-      "2027-07-11": 1313,
-      "2027-07-12": 1113,
-      "2027-07-13": 1011,
-      "2027-07-15": 1028,
-      "2027-07-16": 1020,
-      "2027-07-17": 1028,
-      "2027-07-18": 1113,
-      "2027-07-19": 1403,
-      "2027-07-20": 1028,
-      "2027-07-21": 1113
+      "2027-07-04": 1313,
+      "2027-07-10": 1106,
+      "2027-07-14": 1113,
+      "2027-07-15": 1027,
+      "2027-07-24": 1027
      },
      "alt": {
       "4": {
-       "date": "2027-07-01",
-       "return": "2027-07-05",
+       "date": "2027-07-18",
+       "return": "2027-07-22",
        "price": 1113,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CDG%20on%202027-07-01%20through%202027-07-05"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CDG%20on%202027-07-18%20through%202027-07-22"
       },
       "10": {
        "date": "2027-07-05",
        "return": "2027-07-15",
-       "price": 1007,
+       "price": 1006,
        "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20CDG%20on%202027-07-05%20through%202027-07-15"
       }
      },
@@ -12967,7 +12643,7 @@
    ],
    "activities": [
     {
-     "name": "Free tour a pie por el centro de París (consejo)",
+     "name": "Tour a pie gratuito por el centro de París (propinas)",
      "price": 3,
      "orig": "2 EUR",
      "rating": 5.0,
@@ -12976,25 +12652,25 @@
      "src": "piqod"
     },
     {
-     "name": "Visita guiada privada o en grupos pequeños al Louvre, máximo 6 personas, entrada incluida",
+     "name": "Visita guiada privada o en grupo reducido al Louvre, máximo 6 personas, entrada incluida",
      "price": 61,
      "orig": "56 EUR",
      "rating": 5.0,
-     "reviews": 7311,
+     "reviews": 7312,
      "url": null,
      "src": "piqod"
     },
     {
-     "name": "Visita guiada al Louvre en grupos pequeños, máximo 6 personas, entrada incluida",
+     "name": "Visita guiada en grupos pequeños al Louvre, máx. 6 personas, entrada incluida",
      "price": 61,
      "orig": "56 EUR",
      "rating": 5.0,
-     "reviews": 4398,
+     "reviews": 4399,
      "url": null,
      "src": "piqod"
     },
     {
-     "name": "Los mejores cruceros privados en París con champagne y sorpresas francesas",
+     "name": "Los mejores cruceros privados en París con champán y sorpresas francesas",
      "price": 431,
      "orig": "399 EUR",
      "rating": 5.0,
@@ -13003,25 +12679,25 @@
      "src": "piqod"
     },
     {
-     "name": "Medio día en París: más de 30 atracciones, Torre Eiffel, Montmartre y Notre-Dame",
+     "name": "París en medio día: más de 30 lugares de interés, Torre Eiffel, Montmartre y Notre-Dame",
      "price": 59,
      "orig": "55 EUR",
      "rating": 4.9,
-     "reviews": 3369,
+     "reviews": 3371,
      "url": null,
      "src": "piqod"
     },
     {
-     "name": "Devora el último tour gastronómico de París",
+     "name": "Devora París: tour gastronómico definitivo",
      "price": 103,
      "orig": "95 EUR",
      "rating": 4.9,
-     "reviews": 3429,
+     "reviews": 3430,
      "url": null,
      "src": "piqod"
     },
     {
-     "name": "Excursión de un día a los sitios del Día D y al cementerio de Normandía desde París con almuerzo",
+     "name": "Sitios y cementerio del Día D en Normandía Excursión de un día desde París con almuerzo",
      "price": 124,
      "orig": "115 EUR",
      "rating": 4.8,
@@ -13034,7 +12710,7 @@
      "price": 14,
      "orig": "13 EUR",
      "rating": 4.7,
-     "reviews": 17693,
+     "reviews": 17694,
      "url": null,
      "src": "piqod"
     },
@@ -13044,15 +12720,15 @@
      "orig": "18 EUR",
      "rating": 4.7,
      "reviews": 12276,
-     "url": "https://www.tickadoo.com/es/paris/paris-seine-river-cruise-eiffel-tower-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=420e6c61-d59f-4132-a2d2-2c685fe56df1",
+     "url": "https://www.tickadoo.com/es/paris/paris-seine-river-cruise-eiffel-tower-tickets?utm_source=mcp&utm_medium=agent&utm_campaign=mcp-1.6.0&utm_content=mozilla-get_city_highlights&mcp_rid=37ffd73e-d9cc-4c6d-b94c-f1772249cc6f",
      "src": "tickadoo"
     },
     {
-     "name": "Fundación Louis Vuitton: acceso premium",
+     "name": "Fundación Louis Vuitton: acceso prémium",
      "price": 26,
      "orig": "24 EUR",
      "rating": 4.7,
-     "reviews": 16020,
+     "reviews": 16027,
      "url": null,
      "src": "piqod"
     },
@@ -13066,7 +12742,7 @@
      "src": "piqod"
     },
     {
-     "name": "Combo: Entradas para la Ópera Garnier + Crucero turístico por el Sena en París",
+     "name": "Combo: entradas para la Ópera Garnier + crucero turístico por el Sena en París",
      "price": 45,
      "orig": "42 EUR",
      "rating": 4.7,
@@ -13488,22 +13164,20 @@
     {
      "month": "2027-06",
      "flight": {
-      "date": "2027-06-10",
-      "return": "2027-06-17",
+      "date": "2027-06-12",
+      "return": "2027-06-19",
       "price": 960,
       "sources": {
        "fli": 960
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20FCO%20on%202027-06-10%20through%202027-06-17",
-      "seen": "2026-12-16T04:38+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20FCO%20on%202027-06-12%20through%202027-06-19",
+      "seen": "2026-12-17T17:05+00:00"
      },
      "days": {
-      "2027-06-10": 960,
       "2027-06-12": 960,
       "2027-06-17": 960,
-      "2027-06-18": 1384,
-      "2027-06-26": 1298
+      "2027-06-26": 1223
      },
      "alt": {
       "10": {
@@ -13515,83 +13189,74 @@
      },
      "hotels": [
       {
-       "name": "Casa e Appartamento per Vacanze Gallese",
-       "total": 910,
-       "rating": 4.6,
-       "reviews": 248,
-       "url": "https://www.booking.com/hotel/it/palazzo-gallese.html?checkin=2027-06-10&checkout=2027-06-17&group_adults=4",
-       "src": "trvl"
-      },
-      {
        "name": "Hotel Bar Casarola",
-       "total": 1038,
+       "total": 1034,
        "rating": 4.0,
        "reviews": 316,
-       "url": "https://www.google.com/travel/hotels/entity/ChgI8MGuj5n6ivKBARoLL2cvMXRkOTlfZzgQAQ?q=Roma%2C+Italia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAoSBwjrDxAGGBEYBzICEAAqCwoHOgNVU0QgARoA",
+       "url": "https://www.google.com/travel/hotels/entity/ChgI8MGuj5n6ivKBARoLL2cvMXRkOTlfZzgQAQ?q=Roma%2C+Italia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAwSBwjrDxAGGBMYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
-       "name": "SWEETSUITE Rome",
-       "total": 1205,
-       "rating": 4.5,
-       "reviews": 403,
-       "url": "https://www.booking.com/hotel/it/sweetsuite.html?checkin=2027-06-10&checkout=2027-06-17&group_adults=4",
-       "src": "trvl"
+       "name": "Marini Park Hotel",
+       "total": 1222,
+       "rating": 4.0,
+       "reviews": 717,
+       "url": "https://www.google.com/travel/hotels/entity/ChcIubbJ9-rU4Nc7GgsvZy8xdGQzYm5qZBAB?q=Roma%2C+Italia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAwSBwjrDxAGGBMYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
+      },
+      {
+       "name": "Hotel 325 Tor Vergata",
+       "total": 1224,
+       "rating": 4.2,
+       "reviews": 488,
+       "url": "https://www.google.com/travel/hotels/entity/ChcIgL30udLp4T0aDC9nLzEyaG40OWxxNxAB?q=Roma%2C+Italia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAGGAwSBwjrDxAGGBMYBzICEAAqCwoHOgNVU0QgARoA",
+       "src": "viajante"
       }
      ]
     },
     {
      "month": "2027-07",
      "flight": {
-      "date": "2027-07-14",
-      "return": "2027-07-21",
-      "price": 1256,
+      "date": "2027-07-13",
+      "return": "2027-07-20",
+      "price": 1260,
       "sources": {
-       "fli": 1256
+       "fli": 1260
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20FCO%20on%202027-07-14%20through%202027-07-21",
-      "seen": "2026-12-16T04:38+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20FCO%20on%202027-07-13%20through%202027-07-20",
+      "seen": "2026-12-17T17:05+00:00"
      },
      "days": {
       "2027-07-05": 1546,
-      "2027-07-06": 1380,
-      "2027-07-07": 1331,
-      "2027-07-13": 1337,
-      "2027-07-14": 1256,
-      "2027-07-15": 1699
+      "2027-07-06": 1361,
+      "2027-07-07": 1327,
+      "2027-07-13": 1260
      },
-     "alt": {
-      "10": {
-       "date": "2027-07-02",
-       "return": "2027-07-12",
-       "price": 1546,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20FCO%20on%202027-07-02%20through%202027-07-12"
-      }
-     },
+     "alt": {},
      "hotels": [
       {
        "name": "Luxury Domus AmaDora",
-       "total": 934,
+       "total": 927,
        "rating": 4.7,
        "reviews": 205,
-       "url": "https://www.booking.com/hotel/it/luxury-domus-amadora.html?checkin=2027-07-14&checkout=2027-07-21&group_adults=4",
+       "url": "https://www.booking.com/hotel/it/luxury-domus-amadora.html?checkin=2027-07-13&checkout=2027-07-20&group_adults=4",
+       "src": "trvl"
+      },
+      {
+       "name": "Numa Rome Verso",
+       "total": 1049,
+       "rating": 4.5,
+       "reviews": 1738,
+       "url": "https://www.booking.com/hotel/it/numa-roma-verso.html?checkin=2027-07-13&checkout=2027-07-20&group_adults=4",
        "src": "trvl"
       },
       {
        "name": "Ale & Niki's Home",
-       "total": 976,
+       "total": 1075,
        "rating": 4.6,
        "reviews": 956,
-       "url": "https://www.booking.com/hotel/it/ale-amp-niki-39-s-home.html?checkin=2027-07-14&checkout=2027-07-21&group_adults=4",
-       "src": "trvl"
-      },
-      {
-       "name": "Trinita Rooms",
-       "total": 991,
-       "rating": 4.2,
-       "reviews": 308,
-       "url": "https://www.booking.com/hotel/it/trinita-rooms.html?checkin=2027-07-14&checkout=2027-07-21&group_adults=4",
+       "url": "https://www.booking.com/hotel/it/ale-amp-niki-39-s-home.html?checkin=2027-07-13&checkout=2027-07-20&group_adults=4",
        "src": "trvl"
       }
      ]
@@ -13645,54 +13310,43 @@
     {
      "month": "2027-09",
      "flight": {
-      "date": "2027-09-18",
-      "return": "2027-09-25",
-      "price": 1013,
+      "date": "2027-09-11",
+      "return": "2027-09-18",
+      "price": 1118,
       "sources": {
-       "fli": 1013
+       "fli": 1118
       },
       "check": false,
-      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20FCO%20on%202027-09-18%20through%202027-09-25",
-      "seen": "2026-12-16T04:38+00:00"
+      "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20FCO%20on%202027-09-11%20through%202027-09-18",
+      "seen": "2026-12-17T17:05+00:00"
      },
      "days": {
-      "2027-09-04": 1374,
-      "2027-09-11": 1224,
-      "2027-09-13": 1110,
-      "2027-09-18": 1013,
-      "2027-09-25": 1214
+      "2027-09-11": 1118
      },
-     "alt": {
-      "10": {
-       "date": "2027-09-18",
-       "return": "2027-09-28",
-       "price": 1013,
-       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SJO%20to%20FCO%20on%202027-09-18%20through%202027-09-28"
-      }
-     },
+     "alt": {},
      "hotels": [
       {
-       "name": "Your Vatican Suite",
-       "total": 965,
-       "rating": 4.7,
-       "reviews": 182,
-       "url": "https://www.google.com/travel/hotels/entity/ChkIqvWSxZucjuVeGg0vZy8xMWZrcjAwNTF3EAE?q=Roma%2C+Italia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGBISBwjrDxAJGBkYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "hu Roma camping in town",
+       "total": 1153,
+       "rating": 4.1,
+       "reviews": 12238,
+       "url": "https://www.google.com/travel/hotels/entity/ChcIlKqRqemqp8s5GgsvZy8xdGt6am5ueRAB?q=Roma%2C+Italia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAsSBwjrDxAJGBIYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
-       "name": "Comics Guesthouse",
-       "total": 1103,
-       "rating": 4.4,
-       "reviews": 355,
-       "url": "https://www.google.com/travel/hotels/entity/ChcIpZaXpr27j5cuGgsvZy8xdHZiZ2tfZxAB?q=Roma%2C+Italia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGBISBwjrDxAJGBkYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Hotel 325 Tor Vergata",
+       "total": 1170,
+       "rating": 4.2,
+       "reviews": 488,
+       "url": "https://www.google.com/travel/hotels/entity/ChcIgL30udLp4T0aDC9nLzEyaG40OWxxNxAB?q=Roma%2C+Italia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAsSBwjrDxAJGBIYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       },
       {
-       "name": "Casa per Ferie Ravasco San Pietro",
-       "total": 1149,
-       "rating": 4.0,
-       "reviews": 359,
-       "url": "https://www.google.com/travel/hotels/entity/ChgI35m1xvSHvczWARoLL2cvMXRreHBnN2YQAQ?q=Roma%2C+Italia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGBISBwjrDxAJGBkYBzICEAAqCwoHOgNVU0QgARoA",
+       "name": "Affittacamere Rosa Termini",
+       "total": 1199,
+       "rating": 4.1,
+       "reviews": 103,
+       "url": "https://www.google.com/travel/hotels/entity/ChkI_aeEzuCyoas9Gg0vZy8xMWowajYzNzJqEAE?q=Roma%2C+Italia+hotels&hl=en&curr=USD&ts=CAESEgoCCAMKAggDCgIIAwoCCAMQARogCgIaABIaEhQKBwjrDxAJGAsSBwjrDxAJGBIYBzICEAAqCwoHOgNVU0QgARoA",
        "src": "viajante"
       }
      ]
@@ -13749,11 +13403,11 @@
    ],
    "activities": [
     {
-     "name": "Clase de pasta y tiramisú de Roma: raviolis, fettuccine y buen vino 5*",
+     "name": "Clase de pasta y tiramisú de Roma: raviolis, fettuccine y vino fino 5*",
      "price": 42,
      "orig": "39 EUR",
      "rating": 5.0,
-     "reviews": 5124,
+     "reviews": 5130,
      "url": null,
      "src": "piqod"
     },
@@ -13789,16 +13443,16 @@
      "price": 56,
      "orig": "52 EUR",
      "rating": 4.9,
-     "reviews": 11224,
+     "reviews": 11231,
      "url": null,
      "src": "piqod"
     },
     {
-     "name": "Vaticano sin colas, Capilla Sixtina y San Pedro | Grupo pequeño",
+     "name": "Sin colas Vaticano, Capilla Sixtina y San Pedro | Grupo pequeño",
      "price": 107,
      "orig": "99 EUR",
      "rating": 4.9,
-     "reviews": 8654,
+     "reviews": 8657,
      "url": null,
      "src": "piqod"
     },
@@ -13808,6 +13462,15 @@
      "orig": "104 EUR",
      "rating": 4.9,
      "reviews": 6985,
+     "url": null,
+     "src": "piqod"
+    },
+    {
+     "name": "Museos Vaticanos y Capilla Sixtina: entrada prioritaria",
+     "price": 29,
+     "orig": "27 EUR",
+     "rating": 4.5,
+     "reviews": 45646,
      "url": null,
      "src": "piqod"
     },
@@ -13844,15 +13507,6 @@
      "orig": "47 EUR",
      "rating": 4.5,
      "reviews": 52528,
-     "url": null,
-     "src": "piqod"
-    },
-    {
-     "name": "Entradas combinadas Museos Vaticanos + Rome Pass 48 horas",
-     "price": 71,
-     "orig": "66 EUR",
-     "rating": 4.5,
-     "reviews": 37396,
      "url": null,
      "src": "piqod"
     }
